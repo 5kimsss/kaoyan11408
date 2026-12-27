@@ -1,0 +1,3559 @@
+{
+ "meta": {
+  "title": "计算机考研 11408 知识图谱（293 考点 · 53 周）",
+  "target": {
+   "school": "自定义目标院校",
+   "college": "042 计算机学院",
+   "major": "计算机考研 11408（数一 / 408 / 英一 / 政治）",
+   "code": "101 政治 + 201 英一 + 301 数一 + 408"
+  },
+  "score_target": {
+   "总分": 380,
+   "数学一": 120,
+   "408": 120,
+   "英语一": 70,
+   "政治": 70
+  },
+  "start": "2026-12-17",
+  "exam_date": "2027-12-25",
+  "generated": "2026-12-17 16:20"
+ },
+ "subjects": [
+  {
+   "name": "数学一",
+   "color": "#4C6FB1",
+   "chapters": [
+    {
+     "name": "高等数学 · 函数 极限 连续",
+     "topics": [
+      {
+       "id": "ced887183597",
+       "name": "函数的概念与表示",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "ed381bab8288",
+       "name": "函数的性质（单调/奇偶/周期/有界）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "622c0c6b7cc4",
+       "name": "数列极限的定义与性质",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "279ed7368a9b",
+       "name": "函数极限的定义与计算",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "456fba34e4d5",
+       "name": "无穷小的比较",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "4cd7e337768c",
+       "name": "两个重要极限",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "0202dd4c5e77",
+       "name": "无穷小与无穷大",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "c6dc8ee5af80",
+       "name": "函数连续性与间断点",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "c199ad4d28bb",
+       "name": "连续函数的性质与初等函数连续性",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "高等数学 · 一元函数微分学",
+     "topics": [
+      {
+       "id": "6559db0d4594",
+       "name": "导数与微分的概念",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "279160053818",
+       "name": "求导法则与高阶导数",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "eb9a7a023fbe",
+       "name": "隐函数与参数方程求导",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "64f82d6e3220",
+       "name": "微分中值定理",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "82d097efe46c",
+       "name": "洛必达法则",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "568bd49e5552",
+       "name": "泰勒公式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "904a524de9b3",
+       "name": "单调性与极值",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e2588f42fdbf",
+       "name": "凹凸性与拐点",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "4f3c85b4c996",
+       "name": "渐近线",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dc9e4f1de015",
+       "name": "曲率（数一）",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1690dd3dccdb",
+       "name": "微分学的几何与经济应用",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "高等数学 · 一元函数积分学",
+     "topics": [
+      {
+       "id": "e22deb678ffa",
+       "name": "不定积分的概念与性质",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "86487f33904e",
+       "name": "换元与分部积分",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "152c7ea5e355",
+       "name": "有理函数与三角有理式积分",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "41114ca6e921",
+       "name": "定积分概念与性质",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "01d073726602",
+       "name": "变限积分与牛顿-莱布尼茨公式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "2a248b0ad4b1",
+       "name": "定积分计算",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d6607535c1c1",
+       "name": "反常积分",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "60e5a92b2b68",
+       "name": "定积分的应用：面积/体积/弧长（数一）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "74cc4dad51fe",
+       "name": "物理与经济应用（数一）",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "高等数学 · 向量代数与空间解析几何（数一）",
+     "topics": [
+      {
+       "id": "63f0b52fc0a8",
+       "name": "向量的运算",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "ba9e9bd193f0",
+       "name": "平面与直线方程",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6ec09df696fa",
+       "name": "曲面与空间曲线",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3c983f96d7ea",
+       "name": "距离与夹角计算",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "高等数学 · 多元函数微分学",
+     "topics": [
+      {
+       "id": "36255274358d",
+       "name": "多元函数极限与连续性",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3aeaa50e47d6",
+       "name": "偏导数与全微分",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "85f8349e79ee",
+       "name": "复合函数与隐函数求导",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3391e5ec33bf",
+       "name": "方向导数与梯度（数一）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "0d821d789ec0",
+       "name": "多元函数极值与最值",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "10c7455472cc",
+       "name": "条件极值与拉格朗日乘数法",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "491a6b53c71f",
+       "name": "二重积分的几何意义",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "高等数学 · 多元函数积分学",
+     "topics": [
+      {
+       "id": "8b4038cc1b59",
+       "name": "二重积分计算（直角/极坐标）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "f29860b483ba",
+       "name": "三重积分（数一）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a63954063d5b",
+       "name": "曲线积分（数一）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1882f22571eb",
+       "name": "曲面积分与高斯/格林公式（数一）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "ab87b621677e",
+       "name": "散度与旋度（数一）",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "高等数学 · 无穷级数（数一/数三）",
+     "topics": [
+      {
+       "id": "790b21f2b7f6",
+       "name": "级数收敛的概念与性质",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "714164bac844",
+       "name": "正项级数审敛法",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d1558471e49e",
+       "name": "交错级数与条件收敛",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1b07ee586b6b",
+       "name": "幂级数收敛半径与收敛域",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "8870048f9cba",
+       "name": "幂级数求和与展开",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "fd90d50b9687",
+       "name": "傅里叶级数（数一）",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "高等数学 · 常微分方程",
+     "topics": [
+      {
+       "id": "db3daab3aeb1",
+       "name": "一阶方程：可分离/齐次/线性",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "17508163b2ae",
+       "name": "可降阶的高阶方程",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "600f9ae35588",
+       "name": "二阶常系数线性方程",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "fad2bf16c055",
+       "name": "欧拉方程（数一）",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "5720ca24d9f4",
+       "name": "微分方程的几何与物理应用",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "线性代数 · 行列式",
+     "topics": [
+      {
+       "id": "a0781c5aeedf",
+       "name": "行列式定义与性质",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d7ad81a75ddb",
+       "name": "行列式展开与计算",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "45074c66eb02",
+       "name": "克拉默法则",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "线性代数 · 矩阵",
+     "topics": [
+      {
+       "id": "0d9219ad66a7",
+       "name": "矩阵运算与逆矩阵",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6421c21575f9",
+       "name": "初等变换与初等矩阵",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "176ba74aa6da",
+       "name": "矩阵的秩",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a5c2c444ee45",
+       "name": "分块矩阵",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "线性代数 · 向量",
+     "topics": [
+      {
+       "id": "3ebade2aac68",
+       "name": "向量组的线性相关性",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d96bd2114d84",
+       "name": "极大线性无关组与秩",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "76583ccf0e7f",
+       "name": "向量空间与基（数学一）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d71aae37b260",
+       "name": "施密特正交化",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "线性代数 · 线性方程组",
+     "topics": [
+      {
+       "id": "9101768f7047",
+       "name": "齐次线性方程组解的结构",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a672aa91e10e",
+       "name": "非齐次线性方程组解的结构",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "cb654758114d",
+       "name": "解的判定与通解",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "线性代数 · 特征值与特征向量",
+     "topics": [
+      {
+       "id": "bb9e5cfa1954",
+       "name": "特征值与特征向量的求法",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "fe528a82a37f",
+       "name": "相似对角化",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "8cc8c730efa6",
+       "name": "实对称矩阵的正交对角化",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "96609d36d796",
+       "name": "矩阵相似与合同",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "线性代数 · 二次型",
+     "topics": [
+      {
+       "id": "e94e06d4f9b5",
+       "name": "二次型的标准形与规范形",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "50a628c109fe",
+       "name": "惯性定理",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6a4894a0999f",
+       "name": "正定二次型",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "832747c1f0e6",
+       "name": "正交变换法化标准形",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "概率论与数理统计 · 随机事件与概率",
+     "topics": [
+      {
+       "id": "3dc42f8a7501",
+       "name": "事件的关系与运算",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1bcf97e72362",
+       "name": "古典与几何概型",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1d115a7b5112",
+       "name": "条件概率与乘法公式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "46a5f9177951",
+       "name": "全概率与贝叶斯公式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "815f4c5d9863",
+       "name": "事件的独立性",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "概率论与数理统计 · 随机变量及其分布",
+     "topics": [
+      {
+       "id": "42e357b8327f",
+       "name": "分布函数",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "bfa17358ffef",
+       "name": "离散型分布（0-1/二项/泊松）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "51915d3fac93",
+       "name": "连续型分布（均匀/指数/正态）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b44d9cd5869e",
+       "name": "随机变量函数的分布",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "概率论与数理统计 · 多维随机变量",
+     "topics": [
+      {
+       "id": "c85df410c59f",
+       "name": "联合分布与边缘分布",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "0cfd8f1b2abb",
+       "name": "条件分布与独立性",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "0462e21ea37e",
+       "name": "二维随机变量函数的分布",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dca4c5ec4af8",
+       "name": "常见二维分布（二维正态）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "概率论与数理统计 · 数字特征",
+     "topics": [
+      {
+       "id": "3868266d3c7d",
+       "name": "数学期望",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d0225266011b",
+       "name": "方差与标准差",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "12e4ecdeb0bf",
+       "name": "协方差与相关系数",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b0cc7a39a36d",
+       "name": "矩与协方差矩阵",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "概率论与数理统计 · 大数定律与中心极限定理",
+     "topics": [
+      {
+       "id": "2f4feb131f0e",
+       "name": "切比雪夫/大数定律",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9dc989d40f49",
+       "name": "林德伯格-莱维中心极限定理",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "概率论与数理统计 · 数理统计",
+     "topics": [
+      {
+       "id": "08830a83c9c8",
+       "name": "总体与样本、统计量",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "834bb98c5bd5",
+       "name": "三大抽样分布（χ²/t/F）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "0b33b5aee55c",
+       "name": "参数的点估计（矩估计/最大似然）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dd35b399d363",
+       "name": "区间估计",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dd77d281adef",
+       "name": "假设检验（数一）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "408",
+   "color": "#3F8A72",
+   "chapters": [
+    {
+     "name": "数据结构 · 绪论",
+     "topics": [
+      {
+       "id": "7a2b02279cfc",
+       "name": "数据结构基本概念",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a3ae0023dd05",
+       "name": "算法与复杂度分析",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "数据结构 · 线性表",
+     "topics": [
+      {
+       "id": "7735faf10f5f",
+       "name": "顺序表的实现与应用",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "c18f33c15871",
+       "name": "链表的实现与应用",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e5b3bccaa3e7",
+       "name": "线性表的应用（合并/逆置/查找）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "f26be5a8424b",
+       "name": "静态链表",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "数据结构 · 栈与队列",
+     "topics": [
+      {
+       "id": "744214198863",
+       "name": "栈的顺序与链式实现",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b43c47f7980c",
+       "name": "栈的应用（括号/表达式/递归）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9b7e194a0907",
+       "name": "队列的实现",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3f12ae017edc",
+       "name": "循环队列",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "302f3cdb14a9",
+       "name": "双端队列",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "数据结构 · 串",
+     "topics": [
+      {
+       "id": "057793c21451",
+       "name": "串的存储结构",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "4e0002dca668",
+       "name": "KMP 算法",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "5de8d54669a2",
+       "name": "简单模式匹配",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "数据结构 · 树与二叉树",
+     "topics": [
+      {
+       "id": "2784cc0fa7c8",
+       "name": "二叉树的遍历（先/中/后/层）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "eea9f19245bd",
+       "name": "线索二叉树",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "414426ca6965",
+       "name": "树与森林的转换",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1f7f9ac70741",
+       "name": "哈夫曼树与哈夫曼编码",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dd24d9197c83",
+       "name": "并查集",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dea5e44c1d63",
+       "name": "二叉排序树与平衡二叉树",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b7a4ad1581d3",
+       "name": "红黑树（2022 新增）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "13bb0f4f2c06",
+       "name": "B 树与 B+ 树",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "数据结构 · 图",
+     "topics": [
+      {
+       "id": "006cd201739d",
+       "name": "图的存储（邻接矩阵/邻接表）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "7872255aca89",
+       "name": "图的遍历（DFS/BFS）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "72c4f9a7611a",
+       "name": "最小生成树（Prim/Kruskal）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "cd54fa2455ec",
+       "name": "最短路径（Dijkstra/Floyd）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "52fb26a4cb96",
+       "name": "拓扑排序",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "5972d933abd8",
+       "name": "关键路径",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "数据结构 · 查找",
+     "topics": [
+      {
+       "id": "860239d6055d",
+       "name": "顺序查找与折半查找",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "eb173611348a",
+       "name": "分块查找",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "ea77fb5ca849",
+       "name": "散列表（哈希）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d36ad8d121a6",
+       "name": "散列冲突处理",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "数据结构 · 排序",
+     "topics": [
+      {
+       "id": "98886d5cab91",
+       "name": "插入排序",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "279f33aefe88",
+       "name": "希尔排序",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "df36a227dca5",
+       "name": "交换排序（冒泡/快排）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "15ae97237c8c",
+       "name": "选择排序（简单/堆排序）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e4af86965ab7",
+       "name": "归并排序",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3f01a2fd9d92",
+       "name": "基数排序",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a863620f3ce4",
+       "name": "各排序算法比较",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "70448b93cd48",
+       "name": "外部排序（多路归并/最佳归并树）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机组成原理 · 计算机系统概述",
+     "topics": [
+      {
+       "id": "fa172934c390",
+       "name": "计算机的层次结构",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "97853a463528",
+       "name": "计算机性能指标（CPI/MIPS）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "4821a9319eb1",
+       "name": "冯诺依曼结构",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机组成原理 · 数据的表示和运算",
+     "topics": [
+      {
+       "id": "3249edd0288f",
+       "name": "数制与编码",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "c5abc6b75363",
+       "name": "定点数的表示",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6daabf6d0b25",
+       "name": "定点数运算与溢出判断",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "eab20b750bbe",
+       "name": "浮点数的表示与运算",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a17574cec8d6",
+       "name": "ALU 与进位链",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9d71f5952e5a",
+       "name": "补码加减与乘除法",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机组成原理 · 存储系统",
+     "topics": [
+      {
+       "id": "95f9c6d6eeed",
+       "name": "存储器的分类与性能指标",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "63cb5da500c9",
+       "name": "Cache 原理与映射方式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "06273e232bbc",
+       "name": "Cache 命中与替换算法",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dc938fe12dec",
+       "name": "主存与 Cache 地址映射",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "fab391031806",
+       "name": "虚拟存储器",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "913ffd26d620",
+       "name": "页表与 TLB",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6dd475635041",
+       "name": "外存储器（磁盘/Flash）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "628cfbedab1c",
+       "name": "存储器的校验（海明码/CRC）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机组成原理 · 指令系统",
+     "topics": [
+      {
+       "id": "02e39cce9e93",
+       "name": "指令的格式",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "5534a4e2593c",
+       "name": "寻址方式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "f9df343b77ce",
+       "name": "CISC 与 RISC",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3792aa325367",
+       "name": "指令周期的概念",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1180be6b48e7",
+       "name": "x86 常见指令",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机组成原理 · 中央处理器",
+     "topics": [
+      {
+       "id": "97b596257b03",
+       "name": "CPU 的功能与结构",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "18e6e9f29dca",
+       "name": "指令周期与机器周期",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "33a8990467a9",
+       "name": "数据通路",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "8d6529b2a994",
+       "name": "硬布线控制器",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6248ec746812",
+       "name": "微程序控制器",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "439fef0fa7c2",
+       "name": "流水线原理与冒险",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "8ee6a36fdd51",
+       "name": "流水线性能分析",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "39aacb1a749e",
+       "name": "中断与异常",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1fd32e13c877",
+       "name": "多处理器基础",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机组成原理 · 总线",
+     "topics": [
+      {
+       "id": "072df0492de4",
+       "name": "总线的概念与分类",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "0f67154a593a",
+       "name": "总线仲裁",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "bcfe69186d3d",
+       "name": "总线定时",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机组成原理 · 输入输出系统",
+     "topics": [
+      {
+       "id": "0be85784efe9",
+       "name": "I/O 接口",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d1bcaefaa237",
+       "name": "程序查询方式",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "f127393c27a3",
+       "name": "程序中断方式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6fdca85c0291",
+       "name": "DMA 方式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "2bd3c564d0e1",
+       "name": "I/O 通道",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "操作系统 · 操作系统概述",
+     "topics": [
+      {
+       "id": "f1be4afc5f48",
+       "name": "操作系统的概念与特征",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "07007089385f",
+       "name": "操作系统的分类",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "98cd794463a9",
+       "name": "操作系统的运行机制（内核态/用户态）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "74f0b2b0bf09",
+       "name": "中断与异常",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "04f06126b0e8",
+       "name": "系统调用",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "操作系统 · 进程管理",
+     "topics": [
+      {
+       "id": "0a2658733dd7",
+       "name": "进程的概念与状态转换",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e220ca3742dc",
+       "name": "进程控制块 PCB",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "353c7cc76018",
+       "name": "进程调度算法（FCFS/SJF/RR/优先级）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "68954e9f82f7",
+       "name": "调度指标计算",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a6a76eff5038",
+       "name": "线程概念与多线程模型",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "c61a9ba33a26",
+       "name": "进程同步与互斥",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "10c72ecaf515",
+       "name": "信号量机制",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "36553556aa30",
+       "name": "经典同步问题（生产者-消费者等）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9e4213ea205f",
+       "name": "管程",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "565c7c36b572",
+       "name": "死锁的概念与条件",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d223e24d8b63",
+       "name": "死锁预防/避免（银行家算法）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "操作系统 · 内存管理",
+     "topics": [
+      {
+       "id": "130f0e667fe8",
+       "name": "内存管理的基本概念",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "24d8af096471",
+       "name": "连续分配方式",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "f3f8272070b2",
+       "name": "分页存储管理",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "c5fd316241f3",
+       "name": "分段存储管理",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d847ee48bbeb",
+       "name": "段页式",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d7acd468f9c7",
+       "name": "页面置换算法（OPT/FIFO/LRU/CLOCK）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3863aaafc804",
+       "name": "地址变换机构",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "322e9c8cc408",
+       "name": "虚拟内存的概念",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "操作系统 · 文件管理",
+     "topics": [
+      {
+       "id": "a484b252698d",
+       "name": "文件的概念与元数据",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b2b701b7a58f",
+       "name": "文件的逻辑结构",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6a853478e058",
+       "name": "文件的物理结构（连续/链接/索引）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "7d9fef393fc3",
+       "name": "目录结构",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e074e1e17781",
+       "name": "共享与硬链接/软链接",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9ae3254fb4ea",
+       "name": "磁盘存储管理与调度",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "ba6e8303142c",
+       "name": "文件系统性能",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "操作系统 · 输入输出管理",
+     "topics": [
+      {
+       "id": "3ceda70e9b47",
+       "name": "I/O 控制方式（轮询/中断/DMA）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "7dbcc5ab148c",
+       "name": "设备驱动程序",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6d224ad704af",
+       "name": "设备独立性与 SPOOLing",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "7f8eeb2be288",
+       "name": "缓冲区管理",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机网络 · 计算机网络体系结构",
+     "topics": [
+      {
+       "id": "f7d6920cd984",
+       "name": "体系结构的概念",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "d9594a0e9ee2",
+       "name": "OSI 七层与五层模型",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "663df461ead2",
+       "name": "时延、吞吐量等指标",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机网络 · 物理层",
+     "topics": [
+      {
+       "id": "b6403d1fbc4f",
+       "name": "物理媒介与传输特性",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "8013292856e2",
+       "name": "信道复用技术",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "2a9c1c8b5e56",
+       "name": "数据编码与调制",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "229736f36bf0",
+       "name": "物理层的设备",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机网络 · 数据链路层",
+     "topics": [
+      {
+       "id": "76ce84a0e061",
+       "name": "封装成帧与透明传输",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "f3818fd8e7d9",
+       "name": "差错检测（CRC）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "df286cb5605d",
+       "name": "流量控制（停等/滑动窗口）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e5f4078474ab",
+       "name": "可靠传输（ARQ 协议）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "4373e4d1b84a",
+       "name": "信道划分介质访问控制",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6b5648a1fb80",
+       "name": "CSMA/CD 与 CSMA/CA",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9920bd4be6f7",
+       "name": "以太网与 MAC 地址",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "92cdad67bc4b",
+       "name": "交换机与 VLAN",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "51b10baf4cc7",
+       "name": "PPP 协议",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机网络 · 网络层",
+     "topics": [
+      {
+       "id": "ac6c67615886",
+       "name": "IPv4 数据报与分片",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "cd5480c29f37",
+       "name": "IP 地址与子网划分",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "2a699afa2efb",
+       "name": "CIDR 无分类编址",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "09ed1082bdef",
+       "name": "ARP 协议",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "88b43038284d",
+       "name": "ICMP 协议",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "52775e054754",
+       "name": "路由算法（距离向量/链路状态）",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "c361fd1b90fe",
+       "name": "RIP/OSPF/BGP",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "26ea433b44de",
+       "name": "NAT",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b04d5efe13df",
+       "name": "IPv6 概述",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9a5415847570",
+       "name": "多播与 IGMP",
+       "weight": 1,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机网络 · 传输层",
+     "topics": [
+      {
+       "id": "d195e5aff7c4",
+       "name": "传输层的功能",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e3a3229bd951",
+       "name": "UDP 协议",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "8d3d28ec19f4",
+       "name": "TCP 报文段格式",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "92d84fef96ae",
+       "name": "TCP 三次握手与四次挥手",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "934e9f89fd0c",
+       "name": "TCP 流量控制",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b60870f36a44",
+       "name": "TCP 拥塞控制",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "4897e867f657",
+       "name": "TCP 超时重传",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "计算机网络 · 应用层",
+     "topics": [
+      {
+       "id": "1783e7de5c16",
+       "name": "DNS 域名系统",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6e3bacaac690",
+       "name": "FTP",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "9e42d2fd6a7e",
+       "name": "电子邮件（SMTP/POP3/IMAP）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "32e13aa6fba9",
+       "name": "HTTP 协议",
+       "weight": 3,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "441dd5df6fc7",
+       "name": "HTTPS 与加密",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "a87270116012",
+       "name": "DHCP",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "英语一",
+   "color": "#C08A3E",
+   "chapters": [
+    {
+     "name": "词汇",
+     "topics": [
+      {
+       "id": "8e1c1a74ed51",
+       "name": "红宝书必考词（核心词）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1384a0d87791",
+       "name": "基础词与熟词僻义",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "fd035414d5f7",
+       "name": "词根词缀与形近词",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "语法长难句",
+     "topics": [
+      {
+       "id": "5c44497764c5",
+       "name": "简单句核心结构",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "dcaed7f7d5e8",
+       "name": "从句（名从/定从/状从）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1606dfe99db5",
+       "name": "非谓语动词",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "777c5b0f5863",
+       "name": "倒装/虚拟/强调",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "356fc47318a3",
+       "name": "长难句拆分 4 步法",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "阅读理解（40 分）",
+     "topics": [
+      {
+       "id": "6ba4fe5b8cdd",
+       "name": "主旨大意题",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "cb818508539d",
+       "name": "细节题",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "2a21891727e6",
+       "name": "推理判断题",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "eb0a5818af47",
+       "name": "词义猜测题",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "b2ec9828f1af",
+       "name": "态度题",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "4f79b5b3a5af",
+       "name": "选项特征（绝对化/偷换/无中生有）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "46a384121016",
+       "name": "逐日精读方法",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "新题型（10 分）",
+     "topics": [
+      {
+       "id": "ac1b76be7f27",
+       "name": "七选五",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3977e5b4a9ee",
+       "name": "排序题",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "3367be25af08",
+       "name": "小标题匹配",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "翻译（10 分）",
+     "topics": [
+      {
+       "id": "0876b69234f3",
+       "name": "断句与语序调整",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "77412acbae7b",
+       "name": "术语与固定搭配",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "1a22a49412e5",
+       "name": "真题英译汉练习",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "写作（30 分）",
+     "topics": [
+      {
+       "id": "5c45811cb10d",
+       "name": "小作文（书信/通知）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6fcd7c32bbd3",
+       "name": "大作文（图画/图表）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "372832571e38",
+       "name": "模板与个性化改写",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "完型填空（10 分）",
+     "topics": [
+      {
+       "id": "02e61d3c0cbc",
+       "name": "固定搭配与逻辑关系",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "政治",
+   "color": "#A0567A",
+   "chapters": [
+    {
+     "name": "马克思主义基本原理",
+     "topics": [
+      {
+       "id": "3417178121c2",
+       "name": "哲学（辩证唯物论/唯物辩证法/认识论）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "bdf211491fe6",
+       "name": "政治经济学（剩余价值/资本积累）",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "6a4685d6bd8a",
+       "name": "科学社会主义",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "毛泽东思想和中国特色社会主义理论体系",
+     "topics": [
+      {
+       "id": "629675bc2f3e",
+       "name": "新民主主义革命理论",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "cb6b873202ea",
+       "name": "社会主义改造理论",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "97c14fda75bc",
+       "name": "中国特色社会主义理论体系",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "中国近现代史纲要",
+     "topics": [
+      {
+       "id": "2a5171c2591c",
+       "name": "1840–1919 旧民主主义革命",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "e653853c2a57",
+       "name": "1919–1949 新民主主义革命",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "2f0631eff948",
+       "name": "1949–至今 社会主义建设与改革开放",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "思想道德与法治",
+     "topics": [
+      {
+       "id": "10a48788378f",
+       "name": "人生观/价值观/理想信念",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "ed71d0a50492",
+       "name": "道德与法律基础",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    },
+    {
+     "name": "时政与当代世界经济与政治",
+     "topics": [
+      {
+       "id": "a0540dbe2263",
+       "name": "全年时政热点",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      },
+      {
+       "id": "afcedd03a2a3",
+       "name": "重要会议与讲话",
+       "weight": 2,
+       "status": "todo",
+       "mastery": 0,
+       "first_seen": null,
+       "last_review": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "plan": [
+  {
+   "week": 1,
+   "start": "2026-12-17",
+   "theme": "启动周：高数极限破冰 + 单词/田静第一章；408 起步",
+   "h": {
+    "数学一": 10,
+    "408": 2,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 2,
+   "start": "2026-12-24",
+   "theme": "高数：极限与连续；单词+田静简单句；DS 绪论",
+   "h": {
+    "数学一": 14,
+    "408": 4,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 3,
+   "start": "2026-12-31",
+   "theme": "高数：导数与微分；田静长难句；DS 线性表",
+   "h": {
+    "数学一": 16,
+    "408": 6,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 4,
+   "start": "2027-01-07",
+   "theme": "期末过渡：微分中值定理；DS 栈与队列；每日词汇复习清零",
+   "h": {
+    "数学一": 14,
+    "408": 6,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 5,
+   "start": "2027-01-14",
+   "theme": "寒假：一元积分学；DS 串/KMP/二叉树；长难句专项",
+   "h": {
+    "数学一": 24,
+    "408": 12,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 6,
+   "start": "2027-01-21",
+   "theme": "寒假：定积分与反常积分；DS 树与图；核心词一轮推进",
+   "h": {
+    "数学一": 25,
+    "408": 13,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 7,
+   "start": "2027-01-28",
+   "theme": "寒假：常微分方程；DS 查找与排序；长难句收尾",
+   "h": {
+    "数学一": 24,
+    "408": 13,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 8,
+   "start": "2027-02-04",
+   "theme": "寒假：多元函数微分学；DS 一轮复盘 + 408 计组启动",
+   "h": {
+    "数学一": 24,
+    "408": 14,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 9,
+   "start": "2027-02-11",
+   "theme": "寒假：二重积分与空间解析几何；计组：数据表示与运算",
+   "h": {
+    "数学一": 24,
+    "408": 14,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 10,
+   "start": "2027-02-18",
+   "theme": "寒假收尾：三重积分与线面积分；计组：存储系统与 Cache",
+   "h": {
+    "数学一": 24,
+    "408": 14,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 11,
+   "start": "2027-02-25",
+   "theme": "返校：无穷级数（高数一轮完）；计组：虚拟内存与指令系统",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 12,
+   "start": "2027-03-04",
+   "theme": "高数错题复盘 + 线代行列式；计组：CPU 与数据通路",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 13,
+   "start": "2027-03-11",
+   "theme": "线代：矩阵与初等变换；计组：流水线与中断",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 14,
+   "start": "2027-03-18",
+   "theme": "线代：向量组与方程组；计组：总线与 I/O（计组一轮完）",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 15,
+   "start": "2027-03-25",
+   "theme": "线代：特征值与相似对角化；408 OS 启动：概述与进程调度",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 16,
+   "start": "2027-04-01",
+   "theme": "线代：二次型（线代一轮完）；OS：同步互斥/信号量/死锁",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 17,
+   "start": "2027-04-08",
+   "theme": "概率：随机事件与一维分布；OS：内存分页与页面置换",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 18,
+   "start": "2027-04-15",
+   "theme": "概率：多维随机变量；OS 文件/IO；英一真题阅读 05–08 启动",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 19,
+   "start": "2027-04-22",
+   "theme": "概率：数字特征与中心极限定理；OS 一轮收尾；英一精读",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 20,
+   "start": "2027-04-29",
+   "theme": "概率：数理统计（数学一轮全完）；计网启动：体系与链路层",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 21,
+   "start": "2027-05-06",
+   "theme": "数学一轮总复盘与计算提速；计网：网络层 IP/CIDR/路由",
+   "h": {
+    "数学一": 18,
+    "408": 10,
+    "英语一": 10,
+    "政治": 0
+   }
+  },
+  {
+   "week": 22,
+   "start": "2027-05-13",
+   "theme": "数学强化：高数极限/导数 + 660；计网：传输层 TCP/UDP",
+   "h": {
+    "数学一": 19,
+    "408": 11,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 23,
+   "start": "2027-05-20",
+   "theme": "数学强化：中值定理/积分 + 660；计网应用层（408 一轮全完）",
+   "h": {
+    "数学一": 19,
+    "408": 11,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 24,
+   "start": "2027-05-27",
+   "theme": "数学强化：多元微分/二重积分；408 二轮：DS 树/图大题",
+   "h": {
+    "数学一": 19,
+    "408": 11,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 25,
+   "start": "2027-06-03",
+   "theme": "数学强化：线面积分/级数；408 二轮：计组 Cache/流水线大题",
+   "h": {
+    "数学一": 19,
+    "408": 11,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 26,
+   "start": "2027-06-10",
+   "theme": "数学强化：微分方程 + 1000 题；408 二轮：计组+OS 虚存联动",
+   "h": {
+    "数学一": 18,
+    "408": 11,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 27,
+   "start": "2027-06-17",
+   "theme": "期末周过渡：线代强化启动；408 二轮错题整理；英一真题",
+   "h": {
+    "数学一": 16,
+    "408": 10,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 28,
+   "start": "2027-06-24",
+   "theme": "期末收尾：线代矩阵/向量强化；408 二轮：OS PV 与计网大题",
+   "h": {
+    "数学一": 18,
+    "408": 12,
+    "英语一": 9,
+    "政治": 0
+   }
+  },
+  {
+   "week": 29,
+   "start": "2027-07-01",
+   "theme": "暑假强化：线代特征值/二次型 + 880；408 二轮：DS 算法手写",
+   "h": {
+    "数学一": 26,
+    "408": 20,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 30,
+   "start": "2027-07-08",
+   "theme": "暑假强化：概率论强化全篇；408 计组大题专项；英一阅读 09–12",
+   "h": {
+    "数学一": 26,
+    "408": 20,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 31,
+   "start": "2027-07-15",
+   "theme": "暑假强化：高数难点证明/曲面积分；408 OS+计网综合大题",
+   "h": {
+    "数学一": 26,
+    "408": 20,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 32,
+   "start": "2027-07-22",
+   "theme": "暑假强化：660/880 错题二刷；408 二轮收尾；英一阅读 13–15",
+   "h": {
+    "数学一": 26,
+    "408": 20,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 33,
+   "start": "2027-07-29",
+   "theme": "数学真题一刷（09–13）；408 真题一刷（09–12）；英一阅读 16–18",
+   "h": {
+    "数学一": 26,
+    "408": 20,
+    "英语一": 11,
+    "政治": 0
+   }
+  },
+  {
+   "week": 34,
+   "start": "2027-08-05",
+   "theme": "政治启动（马原+肖1000）；数学真题 14–17；408 真题 13–16",
+   "h": {
+    "数学一": 25,
+    "408": 19,
+    "英语一": 10,
+    "政治": 6
+   }
+  },
+  {
+   "week": 35,
+   "start": "2027-08-12",
+   "theme": "政治（马原+史纲）；数学真题 18–20；408 真题 17–19；阅读二刷",
+   "h": {
+    "数学一": 25,
+    "408": 19,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 36,
+   "start": "2027-08-19",
+   "theme": "政治（史纲+毛中特）；数学真题 21–23；408 真题 20–22",
+   "h": {
+    "数学一": 25,
+    "408": 19,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 37,
+   "start": "2027-08-26",
+   "theme": "政治（新思想+思修）；数学/408 真题 23–26 一刷全完",
+   "h": {
+    "数学一": 25,
+    "408": 19,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 38,
+   "start": "2027-09-02",
+   "theme": "数学真题按题型二刷（高数）；408 真题复盘（DS+计组）；新题型",
+   "h": {
+    "数学一": 23,
+    "408": 18,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 39,
+   "start": "2027-09-09",
+   "theme": "数学真题二刷（线代+概率）；408 真题复盘（OS+计网）；肖1000二刷",
+   "h": {
+    "数学一": 23,
+    "408": 18,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 40,
+   "start": "2027-09-16",
+   "theme": "核对目标院校最新招生目录；数学近10年限时；408 真题二刷（09–15）",
+   "h": {
+    "数学一": 23,
+    "408": 18,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 41,
+   "start": "2027-09-23",
+   "theme": "数学近10年二刷；408 真题二刷（16–21）；英一翻译+完型",
+   "h": {
+    "数学一": 23,
+    "408": 18,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 42,
+   "start": "2027-09-30",
+   "theme": "数学真题全套复盘；408 真题二刷（22–26 完）；英一小作文启动",
+   "h": {
+    "数学一": 23,
+    "408": 18,
+    "英语一": 10,
+    "政治": 7
+   }
+  },
+  {
+   "week": 43,
+   "start": "2027-10-07",
+   "theme": "数学模拟卷启动（李林6/合工大）；408 模拟卷启动；英一大作文",
+   "h": {
+    "数学一": 23,
+    "408": 17,
+    "英语一": 10,
+    "政治": 8
+   }
+  },
+  {
+   "week": 44,
+   "start": "2027-10-14",
+   "theme": "数学全真模拟（2套/周）；408 模拟+压轴大题；政治技巧班",
+   "h": {
+    "数学一": 23,
+    "408": 17,
+    "英语一": 10,
+    "政治": 8
+   }
+  },
+  {
+   "week": 45,
+   "start": "2027-10-21",
+   "theme": "数学模拟+错题清零；408 模拟+高频概念背诵；英一全套限时",
+   "h": {
+    "数学一": 23,
+    "408": 17,
+    "英语一": 10,
+    "政治": 8
+   }
+  },
+  {
+   "week": 46,
+   "start": "2027-10-28",
+   "theme": "冲刺模考：数一/408 各 2 套全真；英一作文练笔；政治刷选择",
+   "h": {
+    "数学一": 22,
+    "408": 17,
+    "英语一": 9,
+    "政治": 10
+   }
+  },
+  {
+   "week": 47,
+   "start": "2027-11-04",
+   "theme": "冲刺模考：数一/408 各 2 套全真；英一全真模考；政治时政",
+   "h": {
+    "数学一": 22,
+    "408": 17,
+    "英语一": 9,
+    "政治": 10
+   }
+  },
+  {
+   "week": 48,
+   "start": "2027-11-11",
+   "theme": "冲刺：数学李林4+错题；408 薄弱点扫盲；政治肖八启动",
+   "h": {
+    "数学一": 21,
+    "408": 16,
+    "英语一": 9,
+    "政治": 12
+   }
+  },
+  {
+   "week": 49,
+   "start": "2027-11-18",
+   "theme": "冲刺：肖八选择题吃透二刷；数一/408 限时套卷",
+   "h": {
+    "数学一": 21,
+    "408": 16,
+    "英语一": 8,
+    "政治": 13
+   }
+  },
+  {
+   "week": 50,
+   "start": "2027-11-25",
+   "theme": "冲刺：数学/408 错题总复盘；英一作文模板默写定稿；肖八复盘",
+   "h": {
+    "数学一": 20,
+    "408": 16,
+    "英语一": 8,
+    "政治": 14
+   }
+  },
+  {
+   "week": 51,
+   "start": "2027-12-02",
+   "theme": "全真模拟（严格 8:30/14:00 作息）；政治肖四启动背诵",
+   "h": {
+    "数学一": 19,
+    "408": 15,
+    "英语一": 8,
+    "政治": 16
+   }
+  },
+  {
+   "week": 52,
+   "start": "2027-12-09",
+   "theme": "肖四大题滚熟 + 选择题复盘；数一/408 保手感回看真题错题",
+   "h": {
+    "数学一": 16,
+    "408": 14,
+    "英语一": 7,
+    "政治": 19
+   }
+  },
+  {
+   "week": 53,
+   "start": "2027-12-16",
+   "theme": "考前一周：过公式/易错点/作文模板/肖四，稳心态上考场",
+   "h": {
+    "数学一": 10,
+    "408": 10,
+    "英语一": 6,
+    "政治": 18
+   }
+  }
+ ]
+}

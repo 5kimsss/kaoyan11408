@@ -1,0 +1,2560 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F4F3EE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="考研工作台">
+<title>考研工作台 · 11408</title>
+<link rel="icon" href="/kaoyan.ico">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/manifest.json">
+<style>
+:root {
+  --bg: #F3F2EC;
+  --bg-elev: rgba(255, 255, 255, 0.88);
+  --bg-solid: #FFFFFF;
+  --bg-subtle: rgba(24, 24, 27, 0.042);
+  --bg-hover: rgba(24, 24, 27, 0.075);
+  --border: rgba(24, 24, 27, 0.075);
+  --border-strong: rgba(24, 24, 27, 0.14);
+  --specular: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --tx: #16161A;
+  --tx-2: #52525E;
+  --tx-3: #8B8B97;
+
+  --accent: #315EFB;
+  --accent-hover: #244CE0;
+  --accent-soft: rgba(49, 94, 251, 0.10);
+  --accent-bd: rgba(49, 94, 251, 0.26);
+  --accent-glow: rgba(49, 94, 251, 0.42);
+
+  --ok: #0E9F6E;
+  --ok-soft: rgba(14, 159, 110, 0.11);
+  --ok-bd: rgba(14, 159, 110, 0.28);
+  --warn: #D97706;
+  --warn-soft: rgba(217, 119, 6, 0.11);
+  --warn-bd: rgba(217, 119, 6, 0.28);
+  --bad: #E11D48;
+  --bad-soft: rgba(225, 29, 72, 0.09);
+  --bad-bd: rgba(225, 29, 72, 0.26);
+  --todo: #71717A;
+  --todo-soft: rgba(113, 113, 122, 0.10);
+  --todo-bd: rgba(113, 113, 122, 0.22);
+
+  --hero-bg: linear-gradient(135deg, #101524 0%, #19223B 48%, #1E2847 100%);
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 28px -16px rgba(15, 23, 42, 0.14);
+  --shadow-hover: 0 6px 16px rgba(15, 23, 42, 0.06), 0 18px 36px -14px rgba(15, 23, 42, 0.18);
+  --shadow-lg: 0 28px 68px -14px rgba(15, 23, 42, 0.30);
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 24px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html.accent-pine {
+  --accent: #0D9468; --accent-hover: #0A7B56;
+  --accent-soft: rgba(13, 148, 104, 0.11); --accent-bd: rgba(13, 148, 104, 0.28); --accent-glow: rgba(13, 148, 104, 0.42);
+}
+html.accent-iris {
+  --accent: #6D4AFF; --accent-hover: #5A38EB;
+  --accent-soft: rgba(109, 74, 255, 0.11); --accent-bd: rgba(109, 74, 255, 0.28); --accent-glow: rgba(109, 74, 255, 0.42);
+}
+
+html.dark {
+  --bg: #0B0D13;
+  --bg-elev: rgba(22, 26, 36, 0.84);
+  --bg-solid: #161A24;
+  --bg-subtle: rgba(255, 255, 255, 0.05);
+  --bg-hover: rgba(255, 255, 255, 0.09);
+  --border: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --specular: inset 0 1px 0 rgba(255, 255, 255, 0.075);
+  --tx: #F4F5F8;
+  --tx-2: #A4AABB;
+  --tx-3: #6E7588;
+  --accent: #6387FF;
+  --accent-hover: #7B9BFF;
+  --accent-soft: rgba(99, 135, 255, 0.15);
+  --accent-bd: rgba(99, 135, 255, 0.34);
+  --accent-glow: rgba(99, 135, 255, 0.48);
+  --ok: #34D399;
+  --ok-soft: rgba(52, 211, 153, 0.14);
+  --warn: #FBBF24;
+  --warn-soft: rgba(251, 191, 36, 0.14);
+  --bad: #FB7185;
+  --bad-soft: rgba(251, 113, 133, 0.14);
+  --todo: #94A3B8;
+  --todo-soft: rgba(148, 163, 184, 0.12);
+  --hero-bg: linear-gradient(135deg, #13192B 0%, #1C2542 50%, #171E35 100%);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.26), 0 12px 30px -12px rgba(0, 0, 0, 0.52);
+  --shadow-hover: 0 8px 20px rgba(0, 0, 0, 0.38), 0 20px 40px -12px rgba(0, 0, 0, 0.65);
+}
+html.dark.accent-pine {
+  --accent: #2DD49A; --accent-hover: #4BE3AE;
+  --accent-soft: rgba(45, 212, 154, 0.15); --accent-bd: rgba(45, 212, 154, 0.34); --accent-glow: rgba(45, 212, 154, 0.45);
+}
+html.dark.accent-iris {
+  --accent: #957BFF; --accent-hover: #AA95FF;
+  --accent-soft: rgba(149, 123, 255, 0.16); --accent-bd: rgba(149, 123, 255, 0.35); --accent-glow: rgba(149, 123, 255, 0.46);
+}
+
+*, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg);
+  color: var(--tx);
+  font: 14.5px/1.55 var(--font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color .3s ease, color .3s ease;
+}
+
+/* 柔和环境光底纹（不刺眼、有层次） */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(640px circle at 92% 4%, rgba(49, 94, 251, 0.075), transparent 62%),
+    radial-gradient(560px circle at 8% 92%, rgba(16, 185, 129, 0.065), transparent 60%),
+    radial-gradient(420px circle at 52% 46%, rgba(245, 158, 11, 0.03), transparent 65%);
+}
+html.dark body::before {
+  background:
+    radial-gradient(680px circle at 90% 4%, rgba(99, 135, 255, 0.13), transparent 62%),
+    radial-gradient(600px circle at 10% 94%, rgba(16, 185, 129, 0.09), transparent 60%),
+    radial-gradient(480px circle at 50% 40%, rgba(139, 92, 246, 0.055), transparent 65%);
+}
+
+button, input, textarea, select { font: inherit; color: inherit; }
+button { border: 0; background: none; cursor: pointer; padding: 0; }
+a { color: inherit; }
+svg.ico { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; transition: transform .22s var(--ease-spring); }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
+
+/* ============ Keyframes ============ */
+@keyframes riseIn { from { opacity: 0; transform: translateY(14px) scale(0.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes panelIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes iconPop { 0% { transform: scale(1); } 45% { transform: scale(1.22); } 100% { transform: scale(1); } }
+@keyframes orbFloatA { 0%, 100% { transform: translate(0, 0) scale(1); } 33% { transform: translate(-30px, 20px) scale(1.14); } 66% { transform: translate(18px, -14px) scale(0.92); } }
+@keyframes orbFloatB { 0%, 100% { transform: translate(0, 0) scale(1); } 40% { transform: translate(34px, -22px) scale(1.15); } 75% { transform: translate(-14px, 16px) scale(0.92); } }
+@keyframes orbFloatC { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(-22px, -18px) scale(1.12); } }
+@keyframes pulseRing { 0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.55); } 70% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); } 100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); } }
+@keyframes sheenSweep { 0% { transform: translateX(-130%) skewX(-18deg); opacity: 0; } 14% { opacity: 0.42; } 44% { transform: translateX(240%) skewX(-18deg); opacity: 0; } 100% { transform: translateX(240%) skewX(-18deg); opacity: 0; } }
+@keyframes checkDraw { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+@keyframes toastIn { from { opacity: 0; transform: translate(-50%, 16px) scale(0.94); } to { opacity: 1; transform: translate(-50%, 0) scale(1); } }
+@keyframes particleFly { 0% { opacity: 1; transform: translate(0, 0) scale(1) rotate(0deg); } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.2) rotate(var(--rot)); } }
+@keyframes popCheck { 0% { transform: scale(1); } 40% { transform: scale(1.24); } 100% { transform: scale(1); } }
+
+.anim-stagger { opacity: 0; animation: riseIn .48s var(--ease-out) forwards; animation-delay: calc(var(--i, 0) * 46ms); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .anim-stagger { opacity: 1; }
+}
+
+/* ============ App Shell ============ */
+.shell { display: flex; min-height: 100vh; }
+
+.rail {
+  display: none; width: 252px; flex-shrink: 0;
+  background: var(--bg-elev);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-right: 1px solid var(--border);
+  position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  padding: 20px 15px 16px;
+  flex-direction: column; justify-content: space-between; z-index: 30;
+  transition: background-color .3s ease, border-color .3s ease;
+}
+.brand { display: flex; align-items: center; gap: 11px; padding: 4px 8px 18px; }
+.brand-mark {
+  width: 36px; height: 36px; border-radius: 11px;
+  background: linear-gradient(135deg, var(--accent), #6366F1);
+  color: #fff; font-weight: 800; font-size: 16px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 20px -5px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.35);
+  flex-shrink: 0;
+  transition: transform .25s var(--ease-spring), box-shadow .25s ease;
+}
+.brand:hover .brand-mark { transform: rotate(-6deg) scale(1.07); }
+.brand-title { font-size: 15.5px; font-weight: 750; letter-spacing: -0.025em; line-height: 1.2; }
+.brand-sub { font-size: 11.5px; color: var(--tx-3); margin-top: 2px; }
+
+.rail-nav { display: flex; flex-direction: column; gap: 4px; }
+.rail-btn {
+  position: relative;
+  display: flex; align-items: center; gap: 10px;
+  width: 100%; padding: 10px 12px; border-radius: 12px;
+  font-size: 14px; font-weight: 500; color: var(--tx-2);
+  transition: background .18s ease, color .18s ease, transform .18s var(--ease-spring), box-shadow .18s ease;
+}
+.rail-btn:hover { background: var(--bg-subtle); color: var(--tx); transform: translateX(3px); }
+.rail-btn.on {
+  background: var(--accent-soft); color: var(--accent); font-weight: 650;
+  box-shadow: inset 0 0 0 1px var(--accent-bd);
+}
+.rail-btn.on::before {
+  content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 3.5px;
+  border-radius: 0 4px 4px 0; background: var(--accent);
+}
+.rail-btn.on svg.ico { animation: iconPop .32s var(--ease-spring); }
+.rail-btn:active { transform: scale(0.97); }
+
+.rail-cta { margin-top: 15px; padding-top: 15px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px; }
+
+/* Upgraded Focus Timer Card */
+.timer-box {
+  --tcol: #3B82F6;
+  margin-top: 14px; padding: 13px; border-radius: 16px;
+  background: linear-gradient(160deg, var(--bg-subtle), transparent);
+  border: 1px solid var(--border);
+  box-shadow: var(--specular);
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+.timer-box.running {
+  border-color: var(--ok-bd);
+  box-shadow: var(--specular), 0 0 0 3px var(--ok-soft);
+}
+.timer-top { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; color: var(--tx-3); font-weight: 600; }
+.timer-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--tcol); display: inline-block; margin-right: 6px; transition: background .25s; }
+.timer-box.running .timer-dot { background: var(--ok); animation: pulseRing 1.8s infinite; }
+.timer-num {
+  font-family: var(--mono); font-size: 27px; font-weight: 800; letter-spacing: -0.03em;
+  text-align: center; margin: 6px 0 6px; color: var(--tx); font-variant-numeric: tabular-nums;
+}
+.timer-prog { height: 4px; border-radius: 99px; background: var(--bg-hover); overflow: hidden; margin-bottom: 9px; }
+.timer-prog i { display: block; height: 100%; border-radius: 99px; background: var(--tcol); transition: width .6s linear, background .25s ease; }
+.timer-box.running .timer-prog i { background: var(--ok); }
+.timer-subs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin-bottom: 6px; padding: 3px; border-radius: 9px; background: var(--bg-subtle); }
+.timer-subs button { padding: 4px 0; border-radius: 6px; font-size: 11px; font-weight: 600; color: var(--tx-3); transition: all .15s; }
+.timer-subs button:hover { color: var(--tx); }
+.timer-subs button.on { background: var(--bg-solid); color: var(--tcol); box-shadow: var(--shadow-xs); }
+.timer-modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 9px; }
+.timer-modes button { padding: 4px 0; border-radius: 7px; font-size: 11px; font-weight: 600; color: var(--tx-3); transition: all .15s; }
+.timer-modes button:hover { color: var(--tx); background: var(--bg-hover); }
+.timer-modes button.on { background: var(--bg-solid); color: var(--tx); box-shadow: var(--shadow-xs); }
+.timer-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; font-size: 11.5px; }
+.timer-link { color: var(--tx-3); font-weight: 500; transition: color .14s; }
+.timer-link:hover { color: var(--accent); }
+
+.rail-foot { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
+.rail-cd {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 9px 12px; border-radius: 12px; background: var(--bg-subtle); border: 1px solid var(--border); font-size: 12.5px; color: var(--tx-2);
+}
+.rail-cd b { font-family: var(--mono); font-size: 15.5px; color: var(--accent); }
+
+.main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+/* Mobile Header */
+.m-top {
+  position: sticky; top: 0; z-index: 25;
+  background: rgba(243, 242, 236, 0.80);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border); padding: 10px 16px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+html.dark .m-top { background: rgba(11, 13, 19, 0.82); }
+.m-top-l, .m-top-r { display: flex; align-items: center; gap: 8px; }
+.cd-pill {
+  display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border-radius: 99px;
+  background: var(--bg-elev); border: 1px solid var(--border); font-size: 12px; font-weight: 600; color: var(--tx); box-shadow: var(--shadow-xs);
+}
+.cd-pill b { font-family: var(--mono); color: var(--accent); }
+.m-timer-pill {
+  display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 99px;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  font-family: var(--mono); font-size: 12px; font-weight: 600; color: var(--tx-2); transition: all .2s;
+}
+.m-timer-pill .timer-dot { background: var(--accent); }
+.m-timer-pill.running { border-color: var(--ok-bd); color: var(--ok); background: var(--ok-soft); }
+.m-timer-pill.running .timer-dot { background: var(--ok); animation: pulseRing 1.8s infinite; }
+.icon-btn {
+  width: 34px; height: 34px; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--bg-elev); border: 1px solid var(--border); color: var(--tx-2);
+  box-shadow: var(--specular);
+  transition: background .16s, color .16s, transform .2s var(--ease-spring);
+}
+.icon-btn:hover { background: var(--bg-hover); color: var(--tx); transform: scale(1.06); }
+.icon-btn:active { transform: scale(0.92); }
+
+.page { width: 100%; max-width: 1060px; margin: 0 auto; padding: 16px 16px 110px; }
+
+/* Mobile Floating Glass Pill Nav */
+.m-nav {
+  position: fixed; left: 16px; right: 16px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  z-index: 30; max-width: 440px; margin: 0 auto;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--border-strong); border-radius: 22px; padding: 5px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
+  box-shadow: 0 14px 36px -8px rgba(15, 23, 42, 0.20), inset 0 1px 0 rgba(255,255,255,0.8);
+}
+html.dark .m-nav { background: rgba(20, 24, 34, 0.88); box-shadow: 0 16px 40px -6px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255,255,255,0.08); }
+.m-nav button {
+  padding: 8px 4px; border-radius: 16px;
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  font-size: 11.5px; font-weight: 500; color: var(--tx-3); transition: all .2s var(--ease-spring);
+}
+.m-nav button.on { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.m-nav button.on svg.ico { animation: iconPop .32s var(--ease-spring); }
+.m-nav button:active { transform: scale(0.93); }
+
+@media (min-width: 900px) {
+  .rail { display: flex; }
+  .m-top, .m-nav { display: none; }
+  .page { padding: 28px 36px 52px; }
+}
+
+/* ============ Cards, Buttons & Inputs ============ */
+.card {
+  background: var(--bg-elev);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md); padding: 19px 21px;
+  box-shadow: var(--shadow-sm), var(--specular);
+  transition: border-color .22s ease, box-shadow .22s ease, background-color .3s ease;
+}
+.card-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+.card-title { margin: 0; font-size: 15px; font-weight: 720; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 7px; }
+.sub { font-size: 12.5px; color: var(--tx-3); }
+.muted { font-size: 13px; color: var(--tx-2); }
+
+.btn {
+  position: relative; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 9.5px 15px; border-radius: 12px; font-size: 13.5px; font-weight: 600;
+  transition: transform .18s var(--ease-spring), background .18s ease, box-shadow .2s ease, border-color .18s ease;
+  white-space: nowrap;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: scale(0.96); }
+.btn:disabled { opacity: .5; pointer-events: none; }
+.btn-pri {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 82%, #6366F1));
+  color: #fff;
+  box-shadow: 0 6px 18px -5px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.28);
+}
+.btn-pri:hover { filter: brightness(1.06); box-shadow: 0 10px 24px -5px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.32); }
+.btn-soft { background: var(--accent-soft); color: var(--accent); }
+.btn-soft:hover { filter: brightness(0.96); }
+.btn-ok { background: var(--ok); color: #fff; box-shadow: 0 5px 14px -4px rgba(15, 157, 110, 0.48); }
+.btn-line { background: var(--bg-elev); border: 1px solid var(--border-strong); color: var(--tx); box-shadow: var(--specular); }
+.btn-line:hover { background: var(--bg-hover); border-color: var(--accent-bd); }
+.btn-ghost { color: var(--tx-2); padding: 6px 10px; }
+.btn-ghost:hover { background: var(--bg-subtle); color: var(--tx); transform: none; }
+.btn-sm { padding: 6.5px 12px; font-size: 12.5px; border-radius: 10px; }
+.btn-xs { padding: 4px 9px; font-size: 11.5px; border-radius: 8px; }
+.btn-full { width: 100%; }
+
+.field {
+  width: 100%; border: 1px solid var(--border-strong);
+  border-radius: 12px; padding: 10px 13px; background: var(--bg-solid); color: var(--tx); outline: none;
+  transition: border-color .18s, box-shadow .18s;
+}
+.field:focus { border-color: var(--accent); box-shadow: 0 0 0 3.5px var(--accent-soft); }
+textarea.field { resize: vertical; min-height: 82px; line-height: 1.6; }
+
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border-radius: 99px; font-size: 11.5px; font-weight: 600; flex-shrink: 0; }
+.b-todo { background: var(--todo-soft); color: var(--todo); }
+.b-learning { background: var(--warn-soft); color: var(--warn); }
+.b-weak { background: var(--bad-soft); color: var(--bad); }
+.b-mastered { background: var(--ok-soft); color: var(--ok); }
+.b-sub { background: var(--bg-subtle); color: var(--tx-2); }
+.b-nudge { background: var(--bad-soft); color: var(--bad); font-size: 10.5px; padding: 1px 7px; }
+.b-nudge-warn { background: var(--warn-soft); color: var(--warn); font-size: 10.5px; padding: 1px 7px; }
+
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.row { display: flex; align-items: center; gap: 10px; }
+.row-wrap { flex-wrap: wrap; }
+.grow { flex: 1; min-width: 0; }
+.mt-8 { margin-top: 8px; } .mt-12 { margin-top: 12px; } .mt-16 { margin-top: 16px; }
+.empty { text-align: center; padding: 26px 12px; color: var(--tx-3); font-size: 13px; }
+.hidden { display: none !important; }
+
+/* ============ Aurora Glass Hero Card ============ */
+.hero {
+  --mx: 78%; --my: 24%;
+  position: relative; overflow: hidden; background: var(--hero-bg);
+  color: #fff; border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--r-lg); padding: 24px 26px;
+  box-shadow: 0 24px 56px -20px rgba(15, 23, 42, 0.56), inset 0 1px 0 rgba(255,255,255,0.16);
+  isolation: isolate;
+}
+.hero-grid {
+  position: absolute; inset: 0; pointer-events: none; z-index: 0; opacity: 0.28;
+  background-image: radial-gradient(rgba(255,255,255,0.22) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: linear-gradient(135deg, rgba(0,0,0,0.85), rgba(0,0,0,0.15));
+}
+.hero-orb-a {
+  position: absolute; right: -45px; top: -80px; width: 290px; height: 290px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(99, 135, 255, 0.45) 0%, rgba(99, 135, 255, 0) 70%);
+  animation: orbFloatA 15s ease-in-out infinite; pointer-events: none; z-index: 0;
+}
+.hero-orb-b {
+  position: absolute; left: -55px; bottom: -100px; width: 270px; height: 270px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.30) 0%, rgba(52, 211, 153, 0) 70%);
+  animation: orbFloatB 19s ease-in-out infinite; pointer-events: none; z-index: 0;
+}
+.hero-orb-c {
+  position: absolute; right: 26%; bottom: -90px; width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.24) 0%, rgba(168, 85, 247, 0) 70%);
+  animation: orbFloatC 17s ease-in-out infinite; pointer-events: none; z-index: 0;
+}
+.hero-spot { position: absolute; inset: 0; pointer-events: none; z-index: 0; background: radial-gradient(400px circle at var(--mx) var(--my), rgba(255,255,255,0.10), transparent 65%); }
+.hero-sheen { position: absolute; top: 0; left: 0; width: 38%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent); animation: sheenSweep 9.5s ease-in-out infinite; pointer-events: none; z-index: 0; }
+.hero-top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.hero-kicker {
+  display: inline-flex; align-items: center; gap: 7px; padding: 4.5px 12px; border-radius: 99px;
+  background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+  font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.92);
+}
+.hero-kicker .dot-live { width: 6px; height: 6px; border-radius: 50%; background: #34D399; animation: pulseRing 2.2s infinite; }
+.hero-main { display: flex; align-items: baseline; gap: 10px; margin-top: 13px; }
+.hero-num {
+  font-family: var(--mono); font-size: 48px; font-weight: 800; line-height: 1; letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(180deg, #FFFFFF 20%, rgba(255,255,255,0.78) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.hero-unit { font-size: 15px; font-weight: 600; color: rgba(255,255,255,0.82); }
+.hero-week { margin-top: 9px; font-size: 13px; color: rgba(255,255,255,0.78); display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.hero-week b { color: #fff; font-weight: 600; }
+.hero-hrs-tag {
+  display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 99px;
+  background: rgba(52, 211, 153, 0.16); border: 1px solid rgba(52, 211, 153, 0.36);
+  color: #6EE7B7; font-family: var(--mono); font-size: 11.5px; font-weight: 600;
+  transition: background .16s, transform .18s var(--ease-spring);
+}
+.hero-hrs-tag:hover { background: rgba(52, 211, 153, 0.28); transform: translateY(-1px); }
+
+.hero-ring-wrap { position: relative; width: 84px; height: 84px; flex-shrink: 0; filter: drop-shadow(0 6px 18px rgba(52, 211, 153, 0.18)); }
+.hero-ring-prog { transition: stroke-dashoffset 1s var(--ease-out); }
+.hero-ring-txt { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.hero-ring-txt b { font-family: var(--mono); font-size: 16px; font-weight: 750; line-height: 1.1; }
+.hero-ring-txt span { font-size: 10px; color: rgba(255,255,255,0.68); margin-top: 1px; }
+
+.hero-stats { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin-top: 20px; }
+.hstat {
+  background: rgba(255,255,255,0.075); border: 1px solid rgba(255,255,255,0.11);
+  backdrop-filter: blur(10px);
+  border-radius: 14px; padding: 11px 11px; text-align: left;
+  transition: background .2s ease, transform .22s var(--ease-spring), border-color .2s ease;
+}
+.hstat:hover { background: rgba(255,255,255,0.14); border-color: var(--hc, rgba(255,255,255,0.28)); transform: translateY(-3px); }
+.hstat:active { transform: scale(0.96); }
+.hstat span { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: rgba(255,255,255,0.78); font-weight: 500; }
+.hstat b { display: block; font-family: var(--mono); font-size: 22px; font-weight: 750; margin-top: 4px; color: #fff; font-variant-numeric: tabular-nums; }
+
+.today-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.act-tile {
+  display: flex; align-items: center; gap: 11px; padding: 13px 14px; border-radius: var(--r-md);
+  background: var(--bg-elev); backdrop-filter: blur(14px);
+  border: 1px solid var(--border); box-shadow: var(--shadow-sm), var(--specular); text-align: left;
+  transition: border-color .2s, transform .22s var(--ease-spring), box-shadow .2s;
+}
+.act-tile:hover { border-color: var(--accent-bd); transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.act-tile:active { transform: scale(0.97); }
+.act-tile.primary {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 80%, #6366F1));
+  border-color: transparent; color: #fff; box-shadow: 0 12px 26px -10px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.25);
+}
+.act-tile .act-ico { width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: var(--accent-soft); color: var(--accent); }
+.act-tile.primary .act-ico { background: rgba(255,255,255,0.18); color: #fff; }
+.act-tile b { display: block; font-size: 13.5px; font-weight: 700; line-height: 1.25; }
+.act-tile small { display: block; font-size: 11px; color: var(--tx-3); margin-top: 2px; }
+.act-tile.primary small { color: rgba(255,255,255,0.80); }
+
+.bento { display: grid; grid-template-columns: 1fr; gap: 15px; margin-top: 15px; }
+@media (min-width: 820px) { .bento { grid-template-columns: 1.05fr 1fr; align-items: start; } .today-actions { display: none; } }
+
+/* Signature Subject Mini Cards */
+.subj-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; margin-top: 15px; }
+@media (min-width: 640px) { .subj-strip { grid-template-columns: repeat(4, 1fr); } }
+.subj-mini {
+  position: relative; overflow: hidden;
+  background: var(--bg-elev); backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  border-radius: 16px; padding: 13px 14px; text-align: left;
+  box-shadow: var(--shadow-sm), var(--specular);
+  transition: border-color .2s, transform .22s var(--ease-spring), box-shadow .22s;
+}
+.subj-mini::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(120px circle at 0% 0%, var(--sc-soft), transparent 72%);
+}
+.subj-mini:hover { border-color: var(--sc-bd); transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.subj-mini:active { transform: scale(0.97); }
+.subj-mini-h { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.subj-emblem {
+  width: 26px; height: 26px; border-radius: 8px; flex-shrink: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--sc-soft); color: var(--sc);
+  font-family: var(--mono); font-size: 12px; font-weight: 800;
+  border: 1px solid var(--sc-bd);
+}
+.subj-name { font-size: 13.5px; font-weight: 700; letter-spacing: -0.01em; }
+.subj-hrs { font-family: var(--mono); font-size: 11.5px; color: var(--tx-2); font-weight: 650; }
+.subj-mini-sub { position: relative; font-size: 11px; color: var(--tx-3); margin-top: 6px; display: flex; justify-content: space-between; }
+.bar { position: relative; height: 6px; background: var(--bg-subtle); border-radius: 99px; overflow: hidden; display: flex; }
+.bar i { display: block; height: 100%; border-radius: 99px; transform-origin: left center; transition: width .75s var(--ease-out); }
+
+/* Journal-Style Today Summary Card */
+.day-card {
+  position: relative; overflow: hidden;
+  display: flex; align-items: flex-start; gap: 15px;
+  padding: 16px 18px 16px 21px; border-radius: var(--r-md);
+  background: var(--bg-elev); backdrop-filter: blur(14px);
+  border: 1px solid var(--border); box-shadow: var(--shadow-sm), var(--specular); margin-top: 15px;
+  transition: transform .22s var(--ease-spring), box-shadow .22s ease;
+}
+.day-card::before {
+  content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3.5px;
+  border-radius: 0 4px 4px 0;
+  background: linear-gradient(180deg, var(--accent), #10B981);
+}
+.day-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.day-thumb {
+  position: relative; width: 78px; height: 78px; border-radius: 12px; overflow: hidden;
+  cursor: pointer; flex-shrink: 0; border: 1px solid var(--border-strong);
+  background: var(--bg-subtle); box-shadow: var(--shadow-xs);
+  transition: transform .22s var(--ease-spring);
+}
+.day-thumb:hover { transform: scale(1.06); }
+.day-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Pick items */
+.pick-row { display: flex; align-items: center; gap: 10px; padding: 10px 10px; margin: 0 -10px; border-radius: 12px; transition: background .16s ease, transform .2s var(--ease-spring); }
+.pick-row:hover { background: var(--bg-subtle); transform: translateX(3px); }
+.pick-row + .pick-row { border-top: 1px solid var(--border); border-radius: 0; }
+.pick-row:hover + .pick-row { border-top-color: transparent; }
+.pick-title { font-size: 13.5px; font-weight: 600; color: var(--tx); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pick-meta { font-size: 12px; color: var(--tx-3); margin-top: 2px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+/* Records */
+.rec { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--border); }
+.rec:first-of-type { border-top: 0; padding-top: 2px; }
+.rec:last-of-type { padding-bottom: 2px; }
+.rec-thumb {
+  width: 66px; height: 66px; border-radius: 12px; overflow: hidden; flex-shrink: 0;
+  border: 1px solid var(--border-strong); background: var(--bg-subtle); cursor: pointer;
+  transition: transform .22s var(--ease-spring), box-shadow .22s ease;
+}
+.rec-thumb:hover { transform: scale(1.06); box-shadow: var(--shadow-sm); }
+.rec-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rec-note { margin-top: 4px; font-size: 13.5px; color: var(--tx-2); line-height: 1.5; word-break: break-word; }
+.rec-del { color: var(--tx-3); padding: 4px; border-radius: 7px; flex-shrink: 0; align-self: flex-start; transition: color .14s, background .14s, transform .18s var(--ease-spring); }
+.rec-del:hover { color: var(--bad); background: var(--bad-soft); transform: scale(1.1); }
+
+/* Numbered 14-day Heatmap */
+.heat-wrap { margin-top: 15px; padding-top: 13px; border-top: 1px solid var(--border); }
+.heat { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 10px; }
+@media (min-width: 520px) { .heat { grid-template-columns: repeat(14, 1fr); gap: 5px; } }
+.hm-btn {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; aspect-ratio: 1; border-radius: 8px;
+  background: var(--bg-subtle); border: 1px solid var(--border);
+  font-family: var(--mono); font-size: 10.5px; font-weight: 600; color: var(--tx-3);
+  transition: transform .22s var(--ease-spring), box-shadow .2s ease, border-color .15s;
+}
+.hm-btn:hover { transform: scale(1.2) translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.16); border-color: var(--accent); z-index: 2; position: relative; }
+.hm-btn:active { transform: scale(0.95); }
+.hm-btn.l1 { background: rgba(14, 159, 110, 0.24); border-color: rgba(14, 159, 110, 0.35); color: var(--ok); }
+.hm-btn.l2 { background: rgba(14, 159, 110, 0.58); border-color: transparent; color: #fff; }
+.hm-btn.l3 { background: #0E9F6E; border-color: transparent; color: #fff; box-shadow: 0 3px 8px -2px rgba(14, 159, 110, 0.48); }
+.hm-btn.today { box-shadow: 0 0 0 2px var(--accent); }
+
+/* History Calendar Modal Grid */
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 10px; }
+.cal-wd { text-align: center; font-size: 11.5px; font-weight: 600; color: var(--tx-3); padding-bottom: 4px; }
+.cal-cell {
+  aspect-ratio: 1; border-radius: 11px; border: 1px solid var(--border);
+  background: var(--bg-subtle); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 3px; font-size: 13px; font-weight: 600;
+  transition: all .18s var(--ease-spring);
+}
+.cal-cell:hover { border-color: var(--accent); transform: translateY(-2px); background: var(--accent-soft); }
+.cal-cell.has { background: var(--ok-soft); border-color: var(--ok-bd); color: var(--ok); }
+.cal-cell.today { box-shadow: 0 0 0 2px var(--accent); }
+.cal-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--ok); }
+
+/* Session pills */
+.ses-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 11px; border-radius: 11px; background: var(--bg-subtle); font-size: 13px; }
+.ses-row + .ses-row { margin-top: 6px; }
+
+/* ============ Page 2: Topics ============ */
+.toolbar {
+  background: var(--bg-elev); backdrop-filter: blur(16px);
+  border: 1px solid var(--border); border-radius: var(--r-md); padding: 14px 16px;
+  box-shadow: var(--shadow-sm), var(--specular); margin-bottom: 14px;
+}
+.search-row { display: flex; gap: 8px; align-items: center; }
+.search-box { position: relative; flex: 1; }
+.search-box svg.ico { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--tx-3); pointer-events: none; }
+.search-box input { padding-left: 38px; padding-right: 40px; }
+.search-kbd { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-family: var(--mono); font-size: 11px; color: var(--tx-3); background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; pointer-events: none; }
+.filter-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex-shrink: 0; padding: 5px 12px; border-radius: 99px; font-size: 12.5px; font-weight: 500; background: var(--bg-subtle); color: var(--tx-2); border: 1px solid transparent; transition: all .18s var(--ease-spring); }
+.chip:hover { background: var(--bg-hover); color: var(--tx); transform: translateY(-1px); }
+.chip:active { transform: scale(0.94); }
+.chip.on { background: var(--tx); color: var(--bg-solid); font-weight: 600; }
+
+.topics-grid { display: grid; grid-template-columns: 1fr; gap: 15px; }
+@media (min-width: 960px) { .topics-grid { grid-template-columns: 1.12fr 0.88fr; align-items: start; } }
+
+.chap { background: var(--bg-elev); backdrop-filter: blur(14px); border: 1px solid var(--border); border-radius: 15px; margin-bottom: 10px; overflow: hidden; box-shadow: var(--shadow-xs), var(--specular); }
+.chap-h { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 15px; text-align: left; font-size: 13.5px; font-weight: 650; transition: background .15s; }
+.chap-h:hover { background: var(--bg-subtle); }
+.chap-h .meta { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 12px; color: var(--tx-3); font-weight: 500; flex-shrink: 0; }
+.chap-chev { transition: transform .24s var(--ease-spring); }
+.chap-chev.open { transform: rotate(90deg); }
+
+.pt { border-top: 1px solid var(--border); }
+.pt-row { width: 100%; display: flex; align-items: center; gap: 10px; padding: 11px 15px; text-align: left; transition: background .14s, padding-left .18s var(--ease-out); }
+.pt-row:hover { background: var(--bg-subtle); padding-left: 19px; }
+.pt-row.sel { background: var(--accent-soft); padding-left: 19px; }
+.pt-name { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 500; }
+.pt-row.sel .pt-name { color: var(--accent); font-weight: 650; }
+.star-dot { font-size: 10.5px; font-weight: 700; color: var(--warn); background: var(--warn-soft); border-radius: 5px; padding: 1px 5px; margin-left: 5px; }
+
+.detail-pane { display: none; }
+@media (min-width: 960px) { .detail-pane { display: block; position: sticky; top: 24px; } }
+.detail-card { animation: panelIn .24s var(--ease-out); }
+.pt-inline { padding: 6px 15px 15px; background: var(--bg-subtle); border-top: 1px solid var(--border); animation: panelIn .22s var(--ease-out); }
+@media (min-width: 960px) { .pt-inline { display: none; } }
+
+.seg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; background: var(--bg-subtle); padding: 4px; border-radius: 12px; }
+.seg.seg-3 { grid-template-columns: repeat(3, 1fr); }
+.seg button { padding: 8px 4px; border-radius: 9px; font-size: 13px; font-weight: 600; color: var(--tx-2); transition: all .2s var(--ease-spring); }
+.seg button:hover { color: var(--tx); }
+.seg button:active { transform: scale(0.94); }
+.seg button.on-todo { background: var(--bg-solid); color: var(--tx); box-shadow: var(--shadow-xs); }
+.seg button.on-learning { background: var(--warn); color: #fff; box-shadow: 0 4px 12px -3px rgba(217,119,6,0.5); }
+.seg button.on-weak { background: var(--bad); color: #fff; box-shadow: 0 4px 12px -3px rgba(225,29,72,0.5); }
+.seg button.on-mastered { background: var(--ok); color: #fff; box-shadow: 0 4px 12px -3px rgba(15,157,110,0.5); }
+
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { padding: 4px 11px; border-radius: 99px; font-size: 12px; font-weight: 500; border: 1px solid var(--border-strong); background: var(--bg-solid); color: var(--tx-2); transition: all .18s var(--ease-spring); }
+.tag:hover { transform: translateY(-1px); }
+.tag.on { background: var(--bad-soft); border-color: var(--bad-bd); color: var(--bad); font-weight: 600; }
+
+/* ============ Page 3: Me, Swatches & Timeline Plan ============ */
+.me-grid { display: grid; grid-template-columns: 1fr; gap: 15px; }
+@media (min-width: 820px) { .me-grid { grid-template-columns: 1fr 1fr; align-items: start; } }
+.subj-row { padding: 10px 0; }
+.subj-row + .subj-row { border-top: 1px solid var(--border); }
+
+.swatches { display: flex; gap: 8px; align-items: center; }
+.swatch {
+  width: 24px; height: 24px; border-radius: 99px; border: 2px solid transparent;
+  transition: transform .18s var(--ease-spring), box-shadow .18s;
+}
+.swatch:hover { transform: scale(1.14); }
+.swatch.on { box-shadow: 0 0 0 2px var(--bg-solid), 0 0 0 4px var(--tx); }
+
+/* 53-Week Timeline Rail */
+.timeline { position: relative; }
+.wk {
+  position: relative;
+  display: flex; align-items: flex-start; gap: 13px;
+  padding: 12px 12px; margin: 0 -12px; border-radius: 13px;
+  transition: background .16s;
+}
+.wk::before {
+  content: ""; position: absolute; left: 22px; top: 34px; bottom: -12px; width: 1.5px;
+  background: var(--border-strong);
+}
+.wk:last-of-type::before { display: none; }
+.wk:hover { background: var(--bg-subtle); }
+.wk.cur {
+  background: var(--accent-soft); border: 1px solid var(--accent-bd); margin: 4px -12px;
+}
+.wk.cur::before { background: var(--accent-bd); }
+.wk-chk {
+  position: relative; z-index: 1;
+  width: 21px; height: 21px; border-radius: 7px; margin-top: 2px;
+  border: 1.8px solid var(--border-strong); background: var(--bg-solid);
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: all .2s var(--ease-spring); color: #fff;
+}
+.wk-chk:hover { border-color: var(--ok); transform: scale(1.12); }
+.wk-chk.on { background: var(--ok); border-color: var(--ok); animation: popCheck .32s var(--ease-spring); }
+.wk-chk.on path { stroke-dasharray: 24; animation: checkDraw .28s ease-out forwards; }
+.wk-hrs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.hr-pill { font-size: 11.5px; font-family: var(--mono); font-weight: 500; padding: 2px 8px; border-radius: 6px; background: var(--bg-subtle); color: var(--tx-2); }
+.hr-pill.done { background: var(--ok-soft); color: var(--ok); font-weight: 600; }
+.wk.cur .hr-pill { background: rgba(255,255,255,0.68); }
+.wk.cur .hr-pill.done { background: var(--ok-soft); color: var(--ok); }
+html.dark .wk.cur .hr-pill { background: rgba(255,255,255,0.08); }
+
+.lan-box { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--bg-subtle); border: 1px solid var(--border); font-family: var(--mono); font-size: 12.5px; margin-top: 12px; }
+
+/* ============ Modal, Lightbox, Toast & Confetti ============ */
+.mask { position: fixed; inset: 0; z-index: 60; background: rgba(10, 12, 18, 0.58); backdrop-filter: blur(6px); display: flex; align-items: flex-end; justify-content: center; animation: fadeMask .18s ease; }
+@keyframes fadeMask { from { opacity: 0; } to { opacity: 1; } }
+.sheet { background: var(--bg-solid); width: 100%; max-width: 540px; max-height: 92vh; overflow-y: auto; border-radius: 24px 24px 0 0; padding: 20px 22px 26px; box-shadow: var(--shadow-lg), var(--specular); border: 1px solid var(--border-strong); animation: sheetIn .28s var(--ease-out); }
+@keyframes sheetIn { from { opacity: 0; transform: translateY(24px) scale(0.97); } to { opacity: 1; transform: none; } }
+@media (min-width: 700px) { .mask { align-items: center; padding: 20px; } .sheet { border-radius: 24px; } }
+.sheet-h { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.sheet-h h3 { margin: 0; font-size: 16.5px; font-weight: 700; letter-spacing: -0.02em; }
+
+.pick-list { max-height: 185px; overflow-y: auto; border: 1px solid var(--border-strong); border-radius: 12px; margin-top: 8px; background: var(--bg-solid); }
+.pick-opt { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 12px; border-top: 1px solid var(--border); text-align: left; font-size: 13.5px; transition: background .12s; }
+.pick-opt:first-child { border-top: 0; }
+.pick-opt:hover { background: var(--bg-subtle); }
+
+.dropzone { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 13px; border-radius: 12px; border: 1.5px dashed var(--border-strong); background: var(--bg-subtle); color: var(--tx-2); font-size: 13px; font-weight: 500; cursor: pointer; transition: border-color .18s, background .18s; }
+.dropzone:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.prev-img { max-width: 100%; max-height: 200px; border-radius: 12px; margin-top: 10px; border: 1px solid var(--border-strong); display: block; }
+
+.lb { position: fixed; inset: 0; z-index: 90; background: rgba(8, 10, 15, 0.92); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out; animation: fadeMask .18s ease; }
+.lb img { max-width: 96vw; max-height: 92vh; border-radius: 14px; box-shadow: 0 24px 64px rgba(0,0,0,0.65); animation: sheetIn .24s var(--ease-out); }
+
+.toast { position: fixed; left: 50%; bottom: 86px; transform: translateX(-50%); z-index: 100; background: #18181B; color: #fff; border: 1px solid rgba(255,255,255,0.14); border-radius: 99px; padding: 9px 18px; font-size: 13px; font-weight: 500; box-shadow: 0 12px 32px rgba(0,0,0,0.32); max-width: 90vw; animation: toastIn .26s var(--ease-spring) forwards; }
+@media (min-width: 900px) { .toast { bottom: 28px; } }
+
+.confetti-dot { position: fixed; z-index: 120; pointer-events: none; width: 7px; height: 7px; border-radius: 2px; animation: particleFly .68s var(--ease-out) forwards; }
+
+/* ============ Weekly Exam Module ============ */
+.sunday-nudge {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 13px 18px; border-radius: var(--r-md); margin-top: 14px;
+  background: linear-gradient(135deg, var(--accent-soft), rgba(16, 185, 129, 0.08));
+  border: 1px solid var(--accent-bd);
+}
+.exam-card {
+  background: var(--bg-elev); backdrop-filter: blur(14px);
+  border: 1px solid var(--border); border-radius: var(--r-md);
+  padding: 18px 20px; box-shadow: var(--shadow-sm), var(--specular);
+  transition: transform .22s var(--ease-spring), border-color .2s, box-shadow .2s;
+}
+.exam-card:hover { transform: translateY(-2px); border-color: var(--accent-bd); box-shadow: var(--shadow-hover); }
+.exam-score { font-family: var(--mono); font-size: 22px; font-weight: 800; color: var(--ok); line-height: 1; }
+.exam-bar {
+  position: sticky; top: 12px; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  padding: 12px 16px; border-radius: var(--r-md); margin-bottom: 14px;
+  background: var(--bg-elev); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-strong); box-shadow: var(--shadow-sm), var(--specular);
+}
+.q-card {
+  background: var(--bg-elev); backdrop-filter: blur(14px);
+  border: 1px solid var(--border); border-radius: var(--r-md);
+  padding: 18px 20px; margin-bottom: 13px; box-shadow: var(--shadow-xs), var(--specular);
+}
+.q-stem { font-size: 14.5px; font-weight: 550; line-height: 1.65; white-space: pre-wrap; margin-top: 10px; color: var(--tx); }
+.q-opts { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.q-opt {
+  width: 100%; display: flex; align-items: flex-start; gap: 10px; text-align: left;
+  padding: 11px 14px; border-radius: 12px;
+  border: 1.5px solid var(--border-strong); background: var(--bg-solid);
+  font-size: 14px; line-height: 1.5; transition: all .16s var(--ease-spring);
+}
+.q-opt:hover:not(:disabled) { border-color: var(--accent-bd); background: var(--accent-soft); transform: translateX(3px); }
+.q-opt.picked { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.q-opt.correct { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); font-weight: 650; }
+.q-opt.wrong { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); font-weight: 600; }
+.q-opt:disabled { cursor: default; }
+.q-ans-box {
+  margin-top: 12px; padding: 14px 16px; border-radius: 13px;
+  background: var(--bg-subtle); border: 1px solid var(--border); font-size: 13.5px; line-height: 1.72;
+}
+.q-ans-box strong { color: var(--tx); }
+.q-ans-head {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px;
+  padding-bottom: 10px; border-bottom: 1px dashed var(--border-strong);
+}
+.q-ans-val { white-space: pre-wrap; color: var(--tx); margin-top: 5px; font-weight: 500; }
+.q-ana-wrap { margin-top: 11px; color: var(--tx-2); white-space: pre-wrap; }
+.q-ana-sec {
+  display: inline-block; margin-top: 8px; margin-bottom: 2px;
+  padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 700;
+  background: var(--accent-soft); color: var(--accent); letter-spacing: 0.01em;
+}
+.q-ana-wrap .q-ana-sec:first-child { margin-top: 0; }
+.q-score-inp {
+  width: 62px; padding: 4px 8px; border-radius: 8px; text-align: center;
+  border: 1px solid var(--border-strong); background: var(--bg-solid);
+  font-family: var(--mono); font-size: 12.5px; font-weight: 600; color: var(--tx);
+}
+.spin { display: inline-block; width: 15px; height: 15px; border: 2px solid rgba(255,255,255,0.35); border-top-color: #fff; border-radius: 50%; animation: sp .7s linear infinite; }
+@keyframes sp { to { transform: rotate(360deg); } }
+
+/* ============ A4 Print Review Sheet ============ */
+#print-sheet { display: none; }
+@media print {
+  @page { size: A4; margin: 14mm 15mm; }
+  html, body { background: #fff !important; color: #111 !important; font-size: 12pt; }
+  body::before, .shell, .m-nav, #modal, #lb, .toast, .confetti-dot { display: none !important; }
+  #print-sheet { display: block !important; }
+  .pr-head { border-bottom: 2px solid #18181B; padding-bottom: 8px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: baseline; }
+  .pr-head h1 { margin: 0; font-size: 17pt; }
+  .pr-head span { font-size: 9.5pt; color: #52525B; }
+  .pr-item { border: 1px solid #D4D4D8; border-radius: 6px; padding: 10px 12px; margin-bottom: 10px; break-inside: avoid; page-break-inside: avoid; }
+  .pr-item-h { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-weight: 700; font-size: 11pt; }
+  .pr-meta { font-size: 9pt; color: #52525B; font-weight: 400; margin-top: 2px; }
+  .pr-body { margin-top: 6px; font-size: 10pt; line-height: 1.55; white-space: pre-wrap; color: #18181B; }
+  .pr-lines { margin-top: 8px; border-top: 1px dashed #A1A1AA; padding-top: 6px; }
+  .pr-line { height: 22px; border-bottom: 1px dotted #D4D4D8; }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <!-- PC 左侧导航栏 -->
+  <aside class="rail">
+    <div>
+      <div class="brand">
+        <div class="brand-mark">研</div>
+        <div>
+          <div class="brand-title">考研工作台</div>
+          <div class="brand-sub">计算机考研 · 11408</div>
+        </div>
+      </div>
+
+      <nav class="rail-nav">
+        <button class="rail-btn" data-t="today" onclick="go('today')">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+          <span>今天</span>
+        </button>
+        <button class="rail-btn" data-t="topics" onclick="go('topics')">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          <span>考点清单</span>
+        </button>
+        <button class="rail-btn" data-t="exams" onclick="go('exams')">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>
+          <span>每周测验</span>
+        </button>
+        <button class="rail-btn" data-t="me" onclick="go('me')">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+          <span>进度与计划</span>
+        </button>
+      </nav>
+
+      <div class="rail-cta">
+        <button class="btn btn-pri btn-full" onclick="openRecord()">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          <span>记一笔学习</span>
+        </button>
+        <button class="btn btn-line btn-full" onclick="openDay()" id="rail-day-btn">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span>今日总结</span>
+        </button>
+      </div>
+
+      <!-- 活体专注计时器 -->
+      <div class="timer-box" id="timer-box">
+        <div class="timer-top">
+          <span><i class="timer-dot"></i><span id="timer-lbl">专注计时</span></span>
+          <button style="color:var(--tx-3);font-size:11px" onclick="resetTimer()">重置</button>
+        </div>
+        <div class="timer-num" id="timer-num">25:00</div>
+        <div class="timer-prog"><i id="timer-prog-bar" style="width:100%"></i></div>
+        <div class="timer-subs" id="timer-subs">
+          <button data-s="数学一" onclick="setTimerSubj('数学一')">数一</button>
+          <button data-s="408" onclick="setTimerSubj('408')">408</button>
+          <button data-s="英语一" onclick="setTimerSubj('英语一')">英一</button>
+          <button data-s="政治" onclick="setTimerSubj('政治')">政治</button>
+        </div>
+        <div class="timer-modes" id="timer-modes">
+          <button class="on" data-m="25" onclick="setTimerMode(25)">25m</button>
+          <button data-m="45" onclick="setTimerMode(45)">45m</button>
+          <button data-m="180" onclick="setTimerMode(180)">模考</button>
+        </div>
+        <div class="row" style="gap:6px">
+          <button class="btn btn-line btn-sm grow" id="timer-btn" onclick="toggleTimer()">开始专注</button>
+          <button class="btn btn-ok btn-sm hidden" id="timer-save" onclick="finishTimerNow(event)">记入</button>
+        </div>
+        <div class="timer-foot">
+          <button class="timer-link" onclick="openSessionModal()">+ 手动补录时长</button>
+          <span class="sub" style="font-size:11px" id="timer-today-min">今日 0m</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="rail-foot">
+      <div class="rail-cd">
+        <span>距离初试</span>
+        <span><b id="cd-pc">--</b> 天</span>
+      </div>
+      <button class="btn btn-ghost btn-full" style="justify-content:space-between;padding:8px 10px" onclick="toggleTheme()">
+        <span class="row" style="gap:8px;font-size:13px">
+          <svg class="ico" id="theme-ico-pc" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <span id="theme-txt-pc">深色模式</span>
+        </span>
+      </button>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <!-- 移动端顶栏 -->
+    <header class="m-top">
+      <div class="m-top-l">
+        <div class="brand-mark" style="width:28px;height:28px;font-size:14px;border-radius:8px">研</div>
+        <span style="font-size:15.5px;font-weight:750;letter-spacing:-0.02em">考研工作台</span>
+      </div>
+      <div class="m-top-r">
+        <button class="m-timer-pill" id="m-timer" onclick="openSessionModal()">
+          <i class="timer-dot" style="margin-right:0"></i>
+          <span id="m-timer-txt">记时长</span>
+        </button>
+        <span class="cd-pill"><b id="cd-m">--</b> 天</span>
+        <button class="icon-btn" onclick="toggleTheme()" aria-label="切换主题">
+          <svg class="ico" id="theme-ico-m" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="view"></main>
+  </div>
+</div>
+
+<!-- 移动端悬浮毛玻璃底栏 -->
+<nav class="m-nav">
+  <button data-t="today" onclick="go('today')">
+    <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+    <span>今天</span>
+  </button>
+  <button data-t="topics" onclick="go('topics')">
+    <svg class="ico" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+    <span>考点</span>
+  </button>
+  <button data-t="exams" onclick="go('exams')">
+    <svg class="ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>
+    <span>周测</span>
+  </button>
+  <button data-t="me" onclick="go('me')">
+    <svg class="ico" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+    <span>我的</span>
+  </button>
+</nav>
+
+<div id="print-sheet"></div>
+<div id="modal"></div>
+<div id="lb" class="lb hidden" onclick="this.classList.add('hidden')"><img id="lbimg" alt="预览"></div>
+
+<script>
+const STATES = { todo: '未学', learning: '在学', weak: '薄弱', mastered: '掌握' };
+const COLORS = { todo: '#71717A', learning: '#D97706', weak: '#E11D48', mastered: '#0E9F6E' };
+const SUBJ_META = {
+  '数学一': { col: '#3B82F6', soft: 'rgba(59,130,246,0.12)', bd: 'rgba(59,130,246,0.28)', icon: '∑' },
+  '408':    { col: '#10B981', soft: 'rgba(16,185,129,0.12)', bd: 'rgba(16,185,129,0.28)', icon: '{}' },
+  '英语一': { col: '#F59E0B', soft: 'rgba(245,158,11,0.12)', bd: 'rgba(245,158,11,0.28)', icon: 'Aa' },
+  '政治':   { col: '#F43F5E', soft: 'rgba(244,63,94,0.12)',  bd: 'rgba(244,63,94,0.28)',  icon: '★' }
+};
+const SUBJ_COL = { '数学一': '#3B82F6', '408': '#10B981', '英语一': '#F59E0B', '政治': '#F43F5E' };
+const TAGS = ['概念模糊', '思路卡壳', '计算失误', '审题遗漏', '耗时过长'];
+const SUBJ_ORDER = ['数学一', '408', '英语一', '政治'];
+
+const ICO = {
+  cam: `<svg class="ico" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>`,
+  pen: `<svg class="ico" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>`,
+  search: `<svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`,
+  trash: `<svg class="ico" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>`,
+  x: `<svg class="ico" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>`,
+  check: `<svg class="ico" style="width:13px;height:13px;stroke-width:2.6" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>`,
+  dl: `<svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
+  ul: `<svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>`,
+  copy: `<svg class="ico" style="width:15px;height:15px" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>`,
+  cal: `<svg class="ico" style="width:14px;height:14px" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>`,
+  print: `<svg class="ico" style="width:15px;height:15px" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>`,
+  clock: `<svg class="ico" style="width:13.5px;height:13.5px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+  spark: `<svg class="ico" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>`,
+  gear: `<svg class="ico" style="width:15px;height:15px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>`,
+  sun: `<path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/><circle cx="12" cy="12" r="4"/>`,
+  moon: `<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>`
+};
+
+let S = null;
+let tab = 'today';
+const UI = { subj: 'all', st: 'all', q: '', sel: null, closed: {}, planAll: false, examId: null, examDraft: {} };
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+const pad = n => String(n).padStart(2, '0');
+const dstr = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const fmtT = ms => { const d = new Date(ms); return `${pad(d.getMonth()+1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const fmtH = mins => { const h = mins / 60; return h === 0 ? '0h' : (h < 10 ? Number(h.toFixed(1)) + 'h' : Math.round(h) + 'h'); };
+const st = id => S.status[id] || { state: 'todo', count: 0, round: 1, errorTags: [], updatedAt: 0 };
+const topic = id => S.topicMap[id];
+const sortHrs = h => SUBJ_ORDER.filter(k => (h || {})[k] > 0).map(k => [k, h[k]]);
+function greeting() {
+  const h = new Date().getHours();
+  if (h < 6) return '夜深了';
+  if (h < 11) return '早安';
+  if (h < 14) return '中午好';
+  if (h < 18) return '下午好';
+  return '晚上好';
+}
+function daysSince(ms) {
+  if (!ms) return 0;
+  const a = new Date(ms); a.setHours(0, 0, 0, 0);
+  const b = new Date(); b.setHours(0, 0, 0, 0);
+  return Math.max(0, Math.round((b - a) / 864e5));
+}
+
+/* ---------- 动效引擎 ---------- */
+function burst(elOrEvent) {
+  let x = window.innerWidth / 2, y = window.innerHeight / 2;
+  if (elOrEvent && elOrEvent.clientX) { x = elOrEvent.clientX; y = elOrEvent.clientY; }
+  else if (elOrEvent && elOrEvent.getBoundingClientRect) {
+    const r = elOrEvent.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top + r.height / 2;
+  }
+  const cols = ['#315EFB', '#34D399', '#FBBF24', '#FB7185', '#A78BFA'];
+  for (let i = 0; i < 18; i++) {
+    const dot = document.createElement('span');
+    dot.className = 'confetti-dot';
+    const ang = (Math.PI * 2 * i) / 18 + (Math.random() - 0.5) * 0.4;
+    const dist = 36 + Math.random() * 48;
+    dot.style.left = x + 'px'; dot.style.top = y + 'px'; dot.style.background = cols[i % cols.length];
+    dot.style.setProperty('--dx', `${Math.cos(ang) * dist}px`);
+    dot.style.setProperty('--dy', `${Math.sin(ang) * dist - 16}px`);
+    dot.style.setProperty('--rot', `${(Math.random() - 0.5) * 340}deg`);
+    document.body.appendChild(dot);
+    setTimeout(() => dot.remove(), 700);
+  }
+}
+
+function animateNumbers(root) {
+  root.querySelectorAll('[data-count]').forEach(el => {
+    const target = Number(el.dataset.count) || 0, suffix = el.dataset.suffix || '';
+    if (target === 0) { el.textContent = '0' + suffix; return; }
+    const dur = Math.min(680, 260 + target * 3), start = performance.now();
+    const tick = now => {
+      const p = Math.min(1, (now - start) / dur), eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+}
+
+function bindHeroMotion() {
+  const hero = $('.hero');
+  if (!hero) return;
+  hero.addEventListener('mousemove', e => {
+    const r = hero.getBoundingClientRect();
+    hero.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+    hero.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+  });
+  const ring = $('.hero-ring-prog');
+  if (ring) {
+    const targetOff = ring.dataset.offset;
+    requestAnimationFrame(() => requestAnimationFrame(() => { ring.style.strokeDashoffset = targetOff; }));
+  }
+}
+
+/* ---------- 专注计时器（基于真实时钟 Date.now，后台切屏/锁屏不丢时） ---------- */
+let tSubj = localStorage.getItem('ky_timer_sub') || '数学一';
+let tMode = 25, tSec = 25 * 60, tElapsed = 0, tAccSec = 0, tStartMs = 0, tRun = false, tInt = null, tCompleting = false;
+
+function saveTimerState() {
+  try {
+    localStorage.setItem('ky_timer_v2', JSON.stringify({
+      subj: tSubj, mode: tMode, accSec: tAccSec, startMs: tStartMs, run: tRun
+    }));
+  } catch (e) {}
+}
+function clearTimerState() {
+  try { localStorage.removeItem('ky_timer_v2'); } catch (e) {}
+}
+function calcTimerNow() {
+  const live = (tRun && tStartMs > 0) ? Math.max(0, Math.floor((Date.now() - tStartMs) / 1000)) : 0;
+  tElapsed = tAccSec + live;
+  tSec = Math.max(0, tMode * 60 - tElapsed);
+}
+function restoreTimerState() {
+  try {
+    const raw = localStorage.getItem('ky_timer_v2');
+    if (!raw) return;
+    const d = JSON.parse(raw);
+    if (!d || typeof d !== 'object') return;
+    if (d.subj) tSubj = d.subj;
+    if (Number(d.mode) > 0) tMode = Number(d.mode);
+    tAccSec = Math.max(0, Number(d.accSec) || 0);
+    tStartMs = Number(d.startMs) || 0;
+    tRun = !!d.run && tStartMs > 0;
+    calcTimerNow();
+    if (tRun) {
+      clearInterval(tInt);
+      tInt = setInterval(tickTimer, 1000);
+      tickTimer();
+    }
+  } catch (e) {}
+}
+async function tickTimer() {
+  if (!tRun || tCompleting) return;
+  calcTimerNow();
+  if (tSec <= 0) {
+    tCompleting = true;
+    clearInterval(tInt); tInt = null;
+    tRun = false; tStartMs = 0; tAccSec = 0;
+    const doneMins = Math.max(1, tMode);
+    tSec = tMode * 60; tElapsed = 0;
+    clearTimerState();
+    playChime(); syncTimerUI();
+    try { await recordTimerMinutes(doneMins); }
+    finally { tCompleting = false; }
+    return;
+  }
+  syncTimerUI();
+}
+
+function fmtTimer(s) {
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sc = s % 60;
+  return h > 0 ? `${h}:${pad(m)}:${pad(sc)}` : `${pad(m)}:${pad(sc)}`;
+}
+function todayStudyMinutes() {
+  if (!S) return 0;
+  const td = dstr();
+  return (S.sessions || []).filter(s => s.date === td).reduce((a, b) => a + (b.minutes || 0), 0);
+}
+function syncTimerUI() {
+  const txt = fmtTimer(tSec);
+  const col = SUBJ_COL[tSubj] || '#3B82F6';
+  const pct = Math.max(0, Math.min(100, (tSec / (tMode * 60)) * 100));
+  if ($('#timer-box')) {
+    $('#timer-box').style.setProperty('--tcol', col);
+    $('#timer-box').classList.toggle('running', tRun);
+  }
+  if ($('#timer-num')) $('#timer-num').textContent = txt;
+  if ($('#timer-prog-bar')) $('#timer-prog-bar').style.width = pct.toFixed(1) + '%';
+  if ($('#m-timer')) $('#m-timer').classList.toggle('running', tRun);
+  if ($('#m-timer-txt')) $('#m-timer-txt').textContent = tRun ? txt : (todayStudyMinutes() > 0 ? `今日 ${fmtH(todayStudyMinutes())}` : '记时长');
+  if ($('#timer-lbl')) $('#timer-lbl').textContent = tRun ? `专注 · ${tSubj}` : `专注 · ${tSubj}`;
+  if ($('#timer-btn')) $('#timer-btn').textContent = tRun ? '暂停' : (tElapsed > 0 ? '继续专注' : '开始专注');
+  if ($('#timer-save')) {
+    const mins = Math.floor(tElapsed / 60);
+    $('#timer-save').classList.toggle('hidden', mins < 1);
+    $('#timer-save').textContent = `记入 ${mins}m`;
+  }
+  if ($('#timer-today-min')) $('#timer-today-min').textContent = `今日 ${todayStudyMinutes()}m`;
+  document.querySelectorAll('#timer-subs button').forEach(b => b.classList.toggle('on', b.dataset.s === tSubj));
+  document.querySelectorAll('#timer-modes button').forEach(b => b.classList.toggle('on', Number(b.dataset.m) === tMode));
+  document.title = tRun ? `${txt} ${tSubj} · 考研工作台` : '考研工作台 · 11408';
+}
+function setTimerSubj(s) { tSubj = s; localStorage.setItem('ky_timer_sub', s); if (tRun || tAccSec > 0) saveTimerState(); syncTimerUI(); }
+function setTimerMode(m) {
+  tMode = m; tRun = false; clearInterval(tInt); tInt = null;
+  tAccSec = 0; tStartMs = 0; tSec = m * 60; tElapsed = 0;
+  clearTimerState(); syncTimerUI();
+}
+function resetTimer() {
+  tRun = false; clearInterval(tInt); tInt = null;
+  tAccSec = 0; tStartMs = 0; tSec = tMode * 60; tElapsed = 0;
+  clearTimerState(); syncTimerUI();
+}
+function playChime() {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    [523.25, 659.25, 783.99].forEach((freq, idx) => {
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'sine'; o.frequency.value = freq;
+      g.gain.setValueAtTime(0.001, ctx.currentTime + idx * 0.14);
+      g.gain.exponentialRampToValueAtTime(0.12, ctx.currentTime + idx * 0.14 + 0.04);
+      g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + idx * 0.14 + 0.45);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(ctx.currentTime + idx * 0.14); o.stop(ctx.currentTime + idx * 0.14 + 0.48);
+    });
+  } catch (e) {}
+}
+async function recordTimerMinutes(mins, ev) {
+  if (mins < 1) return;
+  try {
+    const r = await api('/api/sessions', 'POST', { subject: tSubj, minutes: mins, date: dstr(), source: 'timer', note: `专注计时 ${mins} 分钟` });
+    S.sessions.unshift(r.session);
+    burst(ev); toast(`已自动记入：${tSubj} +${mins} 分钟`); render(false);
+  } catch (e) { toast(e.message); }
+}
+async function finishTimerNow(ev) {
+  calcTimerNow();
+  const mins = Math.floor(tElapsed / 60);
+  if (mins < 1) return;
+  resetTimer();
+  await recordTimerMinutes(mins, ev);
+}
+function toggleTimer() {
+  if (tRun) {
+    calcTimerNow();
+    tAccSec = tElapsed;
+    tStartMs = 0;
+    tRun = false;
+    clearInterval(tInt); tInt = null;
+    saveTimerState();
+  } else {
+    tRun = true;
+    tStartMs = Date.now();
+    saveTimerState();
+    clearInterval(tInt);
+    tInt = setInterval(tickTimer, 1000);
+    tickTimer();
+  }
+  syncTimerUI();
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden && tRun) tickTimer(); });
+window.addEventListener('focus', () => { if (tRun) tickTimer(); });
+
+/* ---------- 主题与强调色 ---------- */
+function applyTheme(dark) {
+  document.documentElement.classList.toggle('dark', dark);
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', dark ? '#0B0D13' : '#F3F2EC');
+  const p = dark ? ICO.sun : ICO.moon;
+  if ($('#theme-ico-pc')) $('#theme-ico-pc').innerHTML = p;
+  if ($('#theme-ico-m')) $('#theme-ico-m').innerHTML = p;
+  if ($('#theme-txt-pc')) $('#theme-txt-pc').textContent = dark ? '浅色模式' : '深色模式';
+}
+function toggleTheme() {
+  const next = !document.documentElement.classList.contains('dark');
+  localStorage.setItem('ky_theme', next ? 'dark' : 'light');
+  applyTheme(next);
+}
+function applyAccent(name) {
+  document.documentElement.classList.remove('accent-pine', 'accent-iris');
+  if (name === 'pine') document.documentElement.classList.add('accent-pine');
+  else if (name === 'iris') document.documentElement.classList.add('accent-iris');
+  localStorage.setItem('ky_accent', name || 'blue');
+  document.querySelectorAll('.swatch').forEach(b => b.classList.toggle('on', b.dataset.ac === (name || 'blue')));
+}
+applyTheme(localStorage.getItem('ky_theme') === 'dark');
+applyAccent(localStorage.getItem('ky_accent') || 'blue');
+
+/* ---------- API & 统计工具 ---------- */
+let toastT;
+function toast(msg) {
+  const o = $('.toast'); if (o) o.remove();
+  const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg;
+  document.body.appendChild(t); clearTimeout(toastT); toastT = setTimeout(() => t.remove(), 2300);
+}
+async function api(path, method = 'GET', body) {
+  const r = await fetch(path, { method, headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || ('请求失败 ' + r.status));
+  return j;
+}
+async function load() {
+  S = await api('/api/bootstrap');
+  S.sessions = S.sessions || [];
+  S.exams = S.exams || [];
+  S.ai = S.ai || { baseUrl: '', model: '', configured: false };
+  S.topicMap = {}; S.topics.forEach(t => S.topicMap[t.id] = t);
+  const all = [...new Set(S.topics.map(t => t.subject))];
+  S.subjects = SUBJ_ORDER.filter(s => all.includes(s)).concat(all.filter(s => !SUBJ_ORDER.includes(s)));
+  if (!UI.sel && S.topics.length) {
+    const active = S.topics.find(t => st(t.id).state !== 'todo');
+    UI.sel = (active || S.topics[0]).id;
+  }
+}
+function counts(list = S.topics) {
+  const c = { todo: 0, learning: 0, weak: 0, mastered: 0 };
+  list.forEach(t => { const k = st(t.id).state; c[k] = (c[k] || 0) + 1; });
+  return c;
+}
+function activeDateCounts() {
+  const m = {};
+  Object.keys(S.days).forEach(d => m[d] = (m[d] || 0) + 1);
+  S.records.forEach(r => { const d = dstr(new Date(r.createdAt)); m[d] = (m[d] || 0) + 1; });
+  (S.sessions || []).forEach(s => { m[s.date] = (m[s.date] || 0) + 1; });
+  return m;
+}
+function streak() {
+  const m = activeDateCounts(); let d = new Date(); d.setHours(0, 0, 0, 0);
+  if (!m[dstr(d)]) d = new Date(d.getTime() - 864e5);
+  let n = 0; while (m[dstr(d)]) { n++; d = new Date(d.getTime() - 864e5); }
+  return n;
+}
+function curWeek() {
+  const today = dstr(); let cur = S.plan[0];
+  for (const w of S.plan) { if (w.start <= today) cur = w; else break; }
+  return cur;
+}
+function weekEndStr(w) {
+  const idx = S.plan.findIndex(x => x.week === w.week);
+  if (idx >= 0 && idx + 1 < S.plan.length) return S.plan[idx + 1].start;
+  const d = new Date(w.start + 'T00:00:00'); d.setDate(d.getDate() + 7); return dstr(d);
+}
+function weekLoggedMins(w) {
+  const start = w.start, end = weekEndStr(w);
+  const bySubj = { '数学一': 0, '408': 0, '英语一': 0, '政治': 0 };
+  let total = 0;
+  (S.sessions || []).forEach(s => {
+    if (s.date >= start && s.date < end) {
+      bySubj[s.subject] = (bySubj[s.subject] || 0) + (s.minutes || 0);
+      total += (s.minutes || 0);
+    }
+  });
+  return { bySubj, total };
+}
+function compress(file, max = 1400, q = 0.8) {
+  return new Promise((res, rej) => {
+    const u = URL.createObjectURL(file), img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, max / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(u);
+      res(c.toDataURL('image/jpeg', q));
+    };
+    img.onerror = () => rej(new Error('图片读取失败'));
+    img.src = u;
+  });
+}
+async function uploadPhoto(dataUrl, prefix) { return api('/api/photos', 'POST', { dataUrl, prefix }); }
+function showImg(url) { $('#lbimg').src = url; $('#lb').classList.remove('hidden'); }
+function copyText(txt) { navigator.clipboard?.writeText(txt).then(() => toast('已复制地址')).catch(() => toast(txt)); }
+
+/* ---------- 导航与渲染 ---------- */
+function go(t, opts = {}) {
+  tab = t;
+  if (opts.subj !== undefined) UI.subj = opts.subj;
+  if (opts.st !== undefined) UI.st = opts.st;
+  if (opts.sel !== undefined) {
+    UI.sel = opts.sel;
+    const tp = topic(opts.sel);
+    if (tp) UI.closed[tp.subject + '|' + tp.chapter] = false;
+  }
+  render(true); window.scrollTo(0, 0);
+}
+function render(animate = true) {
+  document.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === tab));
+  const days = Math.max(0, Math.ceil((new Date((S.meta.exam_date || '2027-12-25') + 'T00:00:00') - new Date().setHours(0, 0, 0, 0)) / 864e5));
+  $('#cd-pc').textContent = days;
+  $('#cd-m').textContent = days;
+  const dayExists = !!S.days[dstr()];
+  if ($('#rail-day-btn')) $('#rail-day-btn').querySelector('span').textContent = dayExists ? '更新今日总结' : '今日总结';
+  syncTimerUI();
+  const view = $('#view');
+  view.innerHTML = tab === 'today' ? vToday() : tab === 'topics' ? vTopics() : tab === 'exams' ? vExams() : vMe();
+  if (tab === 'today') {
+    bindHeroMotion();
+    if (animate) animateNumbers(view);
+  }
+  if (tab === 'me') {
+    const ac = localStorage.getItem('ky_accent') || 'blue';
+    document.querySelectorAll('.swatch').forEach(b => b.classList.toggle('on', b.dataset.ac === ac));
+  }
+}
+
+/* ---------- 页面 1：今天 ---------- */
+function vToday() {
+  const c = counts(), total = S.topics.length, today = dstr();
+  const pct = total ? Math.round(c.mastered / total * 100) : 0;
+  const ringR = 34, ringC = 2 * Math.PI * ringR;
+  const ringOff = ringC * (1 - (total ? c.mastered / total : 0));
+  const day = S.days[today];
+  const w = curWeek();
+  const wTargetH = Object.values(w.h || {}).reduce((a, b) => a + b, 0);
+  const wLog = weekLoggedMins(w);
+
+  const weak = S.topics.filter(t => st(t.id).state === 'weak')
+    .sort((a, b) => (st(a.id).updatedAt || 0) - (st(b.id).updatedAt || 0));
+  const learning = S.topics.filter(t => st(t.id).state === 'learning')
+    .sort((a, b) => (st(a.id).updatedAt || 0) - (st(b.id).updatedAt || 0));
+  const nextTodo = S.topics.filter(t => st(t.id).state === 'todo' && t.weight === '3').slice(0, 3);
+
+  const picks = [
+    ...weak.map(t => {
+      const ds = daysSince(st(t.id).updatedAt);
+      return { t, why: '薄弱待复习', nudge: ds >= 1 ? `${ds}天未复盘` : '', nudgeCls: 'b-nudge' };
+    }),
+    ...learning.map(t => {
+      const ds = daysSince(st(t.id).updatedAt);
+      return { t, why: '进行中', nudge: ds >= 2 ? `${ds}天未看` : '', nudgeCls: 'b-nudge-warn' };
+    }),
+    ...nextTodo.map(t => ({ t, why: '高频推荐', nudge: '', nudgeCls: '' }))
+  ].slice(0, 6);
+
+  const todayRecs = S.records.filter(r => dstr(new Date(r.createdAt)) === today);
+  const earlierRecs = S.records.filter(r => dstr(new Date(r.createdAt)) !== today);
+
+  const dm = activeDateCounts(), heat = [];
+  for (let i = 13; i >= 0; i--) {
+    const dtObj = new Date(Date.now() - i * 864e5);
+    const d = dstr(dtObj), dayNum = dtObj.getDate();
+    const n = dm[d] || 0;
+    const lv = n >= 3 ? 'l3' : n === 2 ? 'l2' : n === 1 ? 'l1' : '';
+    heat.push(`<button class="hm-btn ${lv} ${i === 0 ? 'today' : ''}" onclick="openDayDetail('${d}')" title="${d}${n ? ' · ' + n + ' 项动态（点击查看）' : ' · 点击补录'}">${dayNum}</button>`);
+  }
+
+  const isSunday = new Date().getDay() === 0;
+  const hasRecentExam = (S.exams || []).some(ex => (Date.now() - (ex.createdAt || 0)) < 5 * 864e5);
+  const pendingExam = (S.exams || []).find(ex => ex.status !== 'graded');
+
+  return `
+  <section class="hero anim-stagger" style="--i:0">
+    <div class="hero-grid"></div>
+    <div class="hero-orb-a"></div>
+    <div class="hero-orb-b"></div>
+    <div class="hero-orb-c"></div>
+    <div class="hero-spot"></div>
+    <div class="hero-sheen"></div>
+    <div class="hero-top">
+      <div style="min-width:0;flex:1">
+        <div class="hero-kicker">
+          <span class="dot-live"></span>
+          <span>${greeting()} · 目标 ${esc(S.meta.target_score || '380')} 分 · 第 ${w.week} 周</span>
+        </div>
+        <div class="hero-main">
+          <span class="hero-num" data-count="${streak()}">${streak()}</span>
+          <span class="hero-unit">天连续打卡</span>
+        </div>
+        <div class="hero-week">
+          <b>${esc(w.theme)}</b>
+          <button class="hero-hrs-tag" onclick="openSessionModal()" title="点击补录学习时长">
+            ${ICO.clock} 本周已学 ${fmtH(wLog.total)} / ${wTargetH}h
+          </button>
+        </div>
+      </div>
+      <div class="hero-ring-wrap">
+        <svg width="84" height="84" viewBox="0 0 84 84" style="transform:rotate(-90deg)">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#34D399"/>
+              <stop offset="55%" stop-color="#38BDF8"/>
+              <stop offset="100%" stop-color="#818CF8"/>
+            </linearGradient>
+          </defs>
+          <circle cx="42" cy="42" r="${ringR}" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="6.5"/>
+          <circle class="hero-ring-prog" cx="42" cy="42" r="${ringR}" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
+            stroke-dasharray="${ringC.toFixed(1)}" stroke-dashoffset="${ringC.toFixed(1)}" data-offset="${ringOff.toFixed(1)}"/>
+        </svg>
+        <div class="hero-ring-txt"><b data-count="${pct}" data-suffix="%">${pct}%</b><span>已掌握</span></div>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      ${[
+        ['mastered', '掌握', '#34D399', 'rgba(52,211,153,0.45)'],
+        ['learning', '在学', '#FBBF24', 'rgba(251,191,36,0.45)'],
+        ['weak', '薄弱', '#FB7185', 'rgba(251,113,133,0.45)'],
+        ['todo', '未学', '#94A3B8', 'rgba(148,163,184,0.45)']
+      ].map(([k, lb, col, bd]) => `
+        <button class="hstat" style="--hc:${bd}" onclick="go('topics',{subj:'all',st:'${k}'})">
+          <span><i class="dot" style="background:${col}"></i>${lb}</span>
+          <b data-count="${c[k]}">${c[k]}</b>
+        </button>`).join('')}
+    </div>
+  </section>
+
+  <!-- 移动端快捷入口 -->
+  <div class="today-actions anim-stagger" style="--i:1">
+    <button class="act-tile primary" onclick="openRecord()">
+      <span class="act-ico">${ICO.cam}</span>
+      <div><b>记一笔学习</b><small>选考点 · 拍照存档</small></div>
+    </button>
+    <button class="act-tile" onclick="openDay()">
+      <span class="act-ico">${ICO.pen}</span>
+      <div><b>${day ? '改今日总结' : '今日总结'}</b><small>${day ? '已写 · 点击更新' : '一句话复盘'}</small></div>
+    </button>
+  </div>
+
+  <!-- 四科品牌徽章卡片（本周学时 + 考点进度） -->
+  <div class="subj-strip anim-stagger" style="--i:2">
+    ${S.subjects.map(s => {
+      const m = SUBJ_META[s] || { col: '#315EFB', soft: 'rgba(49,94,251,0.12)', bd: 'rgba(49,94,251,0.28)', icon: '•' };
+      const l = S.topics.filter(t => t.subject === s), k = counts(l), n = l.length || 1;
+      const targetH = Number((w.h || {})[s] || 0);
+      const loggedMin = wLog.bySubj[s] || 0;
+      const hrPct = targetH > 0 ? Math.min(100, (loggedMin / 60) / targetH * 100) : (k.mastered / n * 100);
+      return `<button class="subj-mini" style="--sc:${m.col};--sc-soft:${m.soft};--sc-bd:${m.bd}" onclick="go('topics',{subj:'${esc(s)}',st:'all'})">
+        <div class="subj-mini-h">
+          <div class="row" style="gap:7px">
+            <span class="subj-emblem">${m.icon}</span>
+            <span class="subj-name">${esc(s)}</span>
+          </div>
+          <span class="subj-hrs">${targetH > 0 ? `${fmtH(loggedMin)}/${targetH}h` : (loggedMin > 0 ? fmtH(loggedMin) : '待启动')}</span>
+        </div>
+        <div class="bar mt-12"><i style="width:${hrPct}%;background:${m.col}"></i></div>
+        <div class="subj-mini-sub"><span>考点 ${k.mastered}/${n}</span><span>${k.weak ? '薄弱 ' + k.weak : (k.learning ? '在学 ' + k.learning : '—')}</span></div>
+      </button>`;
+    }).join('')}
+  </div>
+
+  ${isSunday && !hasRecentExam ? `
+  <div class="sunday-nudge anim-stagger" style="--i:2">
+    <div><div style="font-weight:700;font-size:14px">周日周测日到了！</div><div class="sub">根据本周实际打卡内容生成一份专属试卷，检验真实掌握度</div></div>
+    <button class="btn btn-pri btn-sm" onclick="go('exams');openGenExamModal()">${ICO.spark} 生成本周试卷</button>
+  </div>` : (pendingExam ? `
+  <div class="sunday-nudge anim-stagger" style="--i:2">
+    <div><div style="font-weight:700;font-size:14px">有 1 份周测卷待作答：${esc(pendingExam.title)}</div><div class="sub">共 ${(pendingExam.paper?.questions||[]).length} 题 · 建议 ${pendingExam.paper?.durationMin||30} 分钟</div></div>
+    <button class="btn btn-pri btn-sm" onclick="openExam('${pendingExam.id}')">立即作答</button>
+  </div>` : '')}
+
+  ${day ? `
+  <div class="day-card anim-stagger" style="--i:3">
+    <div class="grow">
+      <div class="row" style="justify-content:space-between">
+        <span class="badge b-sub">今日总结 · ${today}</span>
+        <button class="btn btn-ghost btn-xs" onclick="openDay()">编辑</button>
+      </div>
+      <div style="font-weight:720;font-size:15.5px;margin-top:6px;letter-spacing:-0.015em">“${esc(day.quote)}”</div>
+      ${day.note ? `<div class="muted mt-8" style="margin-top:4px">${esc(day.note)}</div>` : ''}
+    </div>
+    ${day.photoUrl ? `<div class="day-thumb" onclick="showImg('${day.photoUrl}')"><img src="${day.photoUrl}" alt="今日照片"></div>` : ''}
+  </div>` : ''}
+
+  <div class="bento">
+    <div class="card anim-stagger" style="--i:4">
+      <div class="card-h">
+        <h2 class="card-title">今天学什么</h2>
+        <span class="sub">遗忘提醒 · 薄弱优先</span>
+      </div>
+      ${picks.length ? picks.map(({ t, why, nudge, nudgeCls }) => {
+        const s = st(t.id);
+        return `<div class="pick-row">
+          <span class="dot" style="background:${COLORS[s.state]}"></span>
+          <div class="grow" style="cursor:pointer" onclick="jump('${t.id}')">
+            <div class="pick-title">${esc(t.title)}</div>
+            <div class="pick-meta">
+              <span>${esc(t.subject)} · ${why}</span>
+              ${nudge ? `<span class="badge ${nudgeCls}">${nudge}</span>` : ''}
+            </div>
+          </div>
+          <button class="btn btn-soft btn-sm" onclick="openRecord('${t.id}')">打卡</button>
+        </div>`;
+      }).join('') : '<div class="empty">全部清空啦，去考点清单挑一节开始</div>'}
+
+      <div class="heat-wrap">
+        <div class="row" style="justify-content:space-between">
+          <span class="sub" style="font-weight:600;color:var(--tx-2)">近 14 天足迹 · 点日期回看</span>
+          <button class="btn btn-ghost btn-xs" onclick="openHistoryCalendar()">${ICO.cal} 历史月历</button>
+        </div>
+        <div class="heat">${heat.join('')}</div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:15px">
+      <div class="card anim-stagger" style="--i:5">
+        <div class="card-h">
+          <h2 class="card-title">今日记录</h2>
+          <div class="row" style="gap:6px">
+            <span class="sub">${todayRecs.length} 条</span>
+            <button class="btn btn-soft btn-xs" onclick="openSessionModal()">+ 补录时长</button>
+          </div>
+        </div>
+        ${todayRecs.length ? todayRecs.map(recHtml).join('') : `<div class="empty">今天还没记学习，点「记一笔学习」开始吧</div>`}
+      </div>
+
+      <div class="card anim-stagger" style="--i:6">
+        <div class="card-h">
+          <h2 class="card-title">更早的记录</h2>
+          <span class="sub">共 ${earlierRecs.length} 条${earlierRecs.length > 5 ? '，显示近 5 条' : ''}</span>
+        </div>
+        ${earlierRecs.length ? earlierRecs.slice(0, 5).map(recHtml).join('') : '<div class="empty">暂无更早记录</div>'}
+      </div>
+    </div>
+  </div>`;
+}
+
+function recHtml(r) {
+  const t = topic(r.pointId) || { title: r.pointId, subject: '' };
+  return `<div class="rec">
+    ${r.photoUrl ? `<div class="rec-thumb" onclick="showImg('${r.photoUrl}')"><img src="${r.photoUrl}" alt="打卡图"></div>` : ''}
+    <div class="grow">
+      <div class="row row-wrap" style="gap:6px">
+        <button style="font-weight:650;font-size:13.5px;text-align:left" onclick="jump('${r.pointId}')">${esc(t.title)}</button>
+        <span class="badge b-${r.state}">${STATES[r.state] || r.state}</span>
+      </div>
+      <div class="sub" style="margin-top:2px">${esc(t.subject)} · ${fmtT(r.createdAt)}</div>
+      ${r.note ? `<div class="rec-note">${esc(r.note)}</div>` : ''}
+    </div>
+    <button class="rec-del" title="删除记录" onclick="delRecord('${r.id}')">${ICO.trash}</button>
+  </div>`;
+}
+
+function jump(id) {
+  const t = topic(id);
+  tab = 'topics'; UI.subj = 'all'; UI.st = 'all'; UI.q = ''; UI.sel = id;
+  if (t) UI.closed[t.subject + '|' + t.chapter] = false;
+  render(true);
+  setTimeout(() => { const e = document.getElementById('pt-' + id); if (e) e.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 60);
+}
+
+/* ---------- 页面 2：考点清单 ---------- */
+function vTopics() {
+  return `
+  <div class="toolbar anim-stagger" style="--i:0">
+    <div class="search-row">
+      <div class="search-box">
+        ${ICO.search}
+        <input type="text" id="q" class="field" placeholder="搜索 293 个考点或章节，如：极限、KMP、Cache…" value="${esc(UI.q)}" oninput="UI.q=this.value;renderList()">
+        <span class="search-kbd">/</span>
+      </div>
+      <button class="btn btn-line btn-sm" onclick="openPrintModal()" title="导出 A4 薄弱/错题复盘单">${ICO.print}<span>打印复盘单</span></button>
+    </div>
+    <div class="filter-row">
+      <div class="chips">
+        ${['all', ...S.subjects].map(s => `<button class="chip ${UI.subj === s ? 'on' : ''}" onclick="UI.subj='${s}';render(false)">${s === 'all' ? '全部科目' : s}</button>`).join('')}
+      </div>
+      <div class="chips">
+        ${['all', 'weak', 'learning', 'mastered', 'todo'].map(s => `<button class="chip ${UI.st === s ? 'on' : ''}" onclick="UI.st='${s}';render(false)">${s === 'all' ? '全部状态' : STATES[s]}</button>`).join('')}
+      </div>
+    </div>
+  </div>
+  <div class="topics-grid">
+    <div id="list" class="anim-stagger" style="--i:1">${listHtml()}</div>
+    <aside class="detail-pane anim-stagger" style="--i:2" id="detail">${detailHtml(UI.sel)}</aside>
+  </div>`;
+}
+
+function renderList() {
+  if ($('#list')) $('#list').innerHTML = listHtml();
+  if ($('#detail')) $('#detail').innerHTML = detailHtml(UI.sel);
+}
+function chapCollapsed(k, pts) {
+  if (UI.closed[k] !== undefined) return UI.closed[k];
+  if (UI.q.trim() || UI.st !== 'all') return false;
+  if (pts.some(p => p.id === UI.sel)) return false;
+  return !pts.some(p => st(p.id).state !== 'todo');
+}
+function toggleChap(enc) {
+  const k = decodeURIComponent(enc);
+  const pts = S.topics.filter(t => t.subject + '|' + t.chapter === k);
+  UI.closed[k] = !chapCollapsed(k, pts);
+  renderList();
+}
+function selectTopic(id) {
+  const isMobile = window.innerWidth < 960;
+  UI.sel = (isMobile && UI.sel === id) ? null : id;
+  renderList();
+}
+function listHtml() {
+  const kw = UI.q.trim().toLowerCase();
+  const list = S.topics.filter(t =>
+    (UI.subj === 'all' || t.subject === UI.subj) &&
+    (UI.st === 'all' || st(t.id).state === UI.st) &&
+    (!kw || t.title.toLowerCase().includes(kw) || t.chapter.toLowerCase().includes(kw))
+  );
+  if (!list.length) return '<div class="card empty">没有找到匹配的考点</div>';
+  const groups = {};
+  list.forEach(t => (groups[t.subject + '|' + t.chapter] = groups[t.subject + '|' + t.chapter] || []).push(t));
+
+  return Object.entries(groups).map(([k, pts]) => {
+    const [sub, ch] = k.split('|');
+    const col = chapCollapsed(k, pts);
+    const done = pts.filter(p => st(p.id).state === 'mastered').length;
+    return `<div class="chap">
+      <button class="chap-h" onclick="toggleChap('${encodeURIComponent(k)}')">
+        <span class="row" style="gap:8px;min-width:0">
+          <span class="dot" style="background:${SUBJ_COL[sub] || '#315EFB'}"></span>
+          <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(UI.subj === 'all' ? sub + ' · ' : '')}${esc(ch)}</span>
+        </span>
+        <span class="meta">${done}/${pts.length} <svg class="ico chap-chev ${col ? '' : 'open'}" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span>
+      </button>
+      ${col ? '' : pts.map(t => {
+        const s = st(t.id), sel = UI.sel === t.id;
+        return `<div class="pt" id="pt-${t.id}">
+          <button class="pt-row ${sel ? 'sel' : ''}" onclick="selectTopic('${t.id}')">
+            <span class="dot" style="background:${COLORS[s.state]}"></span>
+            <span class="pt-name">${esc(t.title)}${t.weight === '3' ? '<span class="star-dot">高频</span>' : ''}</span>
+            <span class="badge b-${s.state}">${STATES[s.state]}</span>
+          </button>
+          ${sel ? `<div class="pt-inline">${detailInner(t)}</div>` : ''}
+        </div>`;
+      }).join('')}
+    </div>`;
+  }).join('');
+}
+
+function detailHtml(id) {
+  const t = id && topic(id);
+  if (!t) return `<div class="card empty">点击左侧任意考点，查看状态、错因与笔记</div>`;
+  return `<div class="card detail-card">
+    <div class="row" style="justify-content:space-between;align-items:flex-start;gap:10px">
+      <div style="min-width:0">
+        <div class="row row-wrap" style="gap:6px">
+          <span class="badge b-sub">${esc(t.subject)}</span>
+          <span class="sub">${esc(t.chapter)}</span>
+        </div>
+        <h2 style="margin:8px 0 0;font-size:17px;line-height:1.35;letter-spacing:-0.02em">${esc(t.title)}</h2>
+      </div>
+      <button class="btn btn-pri btn-sm" onclick="openRecord('${t.id}')">${ICO.cam} 打卡</button>
+    </div>
+    <div class="mt-16">${detailInner(t)}</div>
+  </div>`;
+}
+
+function detailInner(t) {
+  const s = st(t.id);
+  const note = (S.notes[t.id] || {}).text || '';
+  const recs = S.records.filter(r => r.pointId === t.id).slice(0, 4);
+  return `
+    <div class="seg">
+      ${Object.keys(STATES).map(k => `<button class="${s.state === k ? 'on-' + k : ''}" onclick="setState('${t.id}','${k}',event)">${STATES[k]}</button>`).join('')}
+    </div>
+    <div class="row row-wrap mt-12" style="justify-content:space-between">
+      <div class="row" style="gap:6px">
+        <span class="sub">复习轮次</span>
+        ${[1, 2, 3].map(r => `<button class="chip ${s.round === r ? 'on' : ''}" onclick="setRound('${t.id}',${r})">${r === 3 ? '三刷+' : r === 2 ? '二刷' : '一刷'}</button>`).join('')}
+      </div>
+      <button class="btn btn-soft btn-sm" style="display:${window.innerWidth < 960 ? 'inline-flex' : 'none'}" onclick="openRecord('${t.id}')">${ICO.cam} 拍照打卡</button>
+    </div>
+    ${s.state === 'weak' ? `
+      <div class="mt-12">
+        <div class="sub" style="margin-bottom:6px">标记错因（方便周日复盘）</div>
+        <div class="tags">${TAGS.map(g => `<button class="tag ${(s.errorTags || []).includes(g) ? 'on' : ''}" onclick="toggleTag('${t.id}','${g}')">${g}</button>`).join('')}</div>
+      </div>` : ''}
+    <div class="mt-12">
+      <div class="row" style="justify-content:space-between;margin-bottom:6px">
+        <span class="sub">考点笔记</span>
+        <span class="sub" id="note-st">自动保存到数据库</span>
+      </div>
+      <textarea class="field" placeholder="记下易错点、解题套路、公式提醒…" oninput="saveNote('${t.id}',this.value)">${esc(note)}</textarea>
+    </div>
+    ${recs.length ? `<div class="mt-16"><div class="sub" style="margin-bottom:6px">打卡历史（${recs.length}）</div>${recs.map(recHtml).join('')}</div>` : ''}
+  `;
+}
+
+async function setState(id, state, ev) {
+  try {
+    const r = await api('/api/topic/' + id, 'POST', { state });
+    S.status[id] = r.status;
+    if (state === 'mastered') burst(ev);
+    renderList();
+    toast(state === 'mastered' ? '拿下！已标记为「掌握」' : '已标记为「' + STATES[state] + '」');
+  } catch (e) { toast(e.message); }
+}
+async function setRound(id, round) {
+  try { const r = await api('/api/topic/' + id, 'POST', { round }); S.status[id] = r.status; renderList(); }
+  catch (e) { toast(e.message); }
+}
+async function toggleTag(id, tag) {
+  const cur = [...(st(id).errorTags || [])]; const i = cur.indexOf(tag); i >= 0 ? cur.splice(i, 1) : cur.push(tag);
+  try { const r = await api('/api/topic/' + id, 'POST', { errorTags: cur }); S.status[id] = r.status; renderList(); }
+  catch (e) { toast(e.message); }
+}
+const noteTimers = {};
+function saveNote(id, text) {
+  S.notes[id] = { text, updatedAt: Date.now() };
+  if ($('#note-st')) $('#note-st').textContent = '保存中…';
+  clearTimeout(noteTimers[id]);
+  noteTimers[id] = setTimeout(() => api('/api/topic/' + id, 'POST', { note: text })
+    .then(() => { if ($('#note-st')) $('#note-st').textContent = '已保存'; })
+    .catch(e => toast(e.message)), 500);
+}
+
+/* ---------- 弹窗：补录学习时长 ---------- */
+let sesSubj = '数学一', sesMin = 60;
+function openSessionModal(presetDate = null) {
+  modalType = 'session'; sesSubj = tSubj || '数学一'; sesMin = 60;
+  const dt = presetDate || dstr();
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>记录学习时长</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+    <div class="sub">选择科目</div>
+    <div class="seg mt-8" id="ses-sub">
+      ${SUBJ_ORDER.map(s => `<button class="${sesSubj === s ? 'on-todo' : ''}" onclick="sesPickSubj('${s}')">${s}</button>`).join('')}
+    </div>
+    <div class="sub mt-12">快捷时长（分钟）</div>
+    <div class="chips mt-8" id="ses-presets">
+      ${[25, 45, 60, 90, 120, 180].map(m => `<button class="chip ${sesMin === m ? 'on' : ''}" onclick="sesPickMin(${m})">${m} 分钟</button>`).join('')}
+    </div>
+    <div class="row mt-12">
+      <div class="grow"><div class="sub" style="margin-bottom:4px">自定义分钟</div><input type="number" id="ses-min" class="field" min="1" max="720" value="${sesMin}" oninput="sesMin=Number(this.value)||0"></div>
+      <div class="grow"><div class="sub" style="margin-bottom:4px">日期</div><input type="date" id="ses-date" class="field" value="${dt}"></div>
+    </div>
+    <input type="text" id="ses-note" class="field mt-12" placeholder="备注：如 刷完高数极限例题（选填）">
+    <button class="btn btn-pri btn-full mt-16" id="ses-save" onclick="saveSession(event)">记入本周学时</button>
+  </div></div>`;
+}
+function sesPickSubj(s) {
+  sesSubj = s;
+  document.querySelectorAll('#ses-sub button').forEach(b => b.className = b.textContent === s ? 'on-todo' : '');
+}
+function sesPickMin(m) {
+  sesMin = m; if ($('#ses-min')) $('#ses-min').value = m;
+  document.querySelectorAll('#ses-presets button').forEach(b => b.classList.toggle('on', b.textContent === m + ' 分钟'));
+}
+async function saveSession(ev) {
+  const mins = Number($('#ses-min').value || 0);
+  if (mins < 1 || mins > 720) return toast('请输入 1–720 分钟');
+  const btn = $('#ses-save'); btn.disabled = true; btn.textContent = '保存中…';
+  try {
+    const r = await api('/api/sessions', 'POST', { subject: sesSubj, minutes: mins, date: $('#ses-date').value || dstr(), source: 'manual', note: $('#ses-note').value });
+    S.sessions.unshift(r.session);
+    burst(ev); closeModal(); render(false); toast(`已记入：${sesSubj} +${mins} 分钟`);
+  } catch (e) { toast(e.message); btn.disabled = false; btn.textContent = '记入本周学时'; }
+}
+async function delSession(id, reopenDate = null) {
+  if (!confirm('删除这条时长记录？')) return;
+  try {
+    await api('/api/sessions/' + id, 'DELETE');
+    S.sessions = S.sessions.filter(s => s.id !== id);
+    render(false);
+    if (reopenDate) openDayDetail(reopenDate);
+    toast('已删除');
+  } catch (e) { toast(e.message); }
+}
+
+/* ---------- 弹窗：某日详情回看 / 补录 & 历史月历 ---------- */
+function openDayDetail(dateStr) {
+  modalType = 'dayDetail';
+  const d = S.days[dateStr];
+  const recs = S.records.filter(r => dstr(new Date(r.createdAt)) === dateStr);
+  const sess = (S.sessions || []).filter(s => s.date === dateStr);
+  const totMin = sess.reduce((a, b) => a + (b.minutes || 0), 0);
+  const tag = dateStr === dstr() ? ' · 今天' : '';
+
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>${dateStr}${tag}</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+
+    <div style="padding:14px;border-radius:14px;background:var(--bg-subtle);border:1px solid var(--border)">
+      <div class="row" style="justify-content:space-between">
+        <span class="sub" style="font-weight:600;color:var(--tx-2)">每日总结</span>
+        <button class="btn btn-soft btn-xs" onclick="openDay('${dateStr}')">${d ? '编辑总结' : '+ 补写总结'}</button>
+      </div>
+      ${d ? `
+        <div style="font-weight:700;font-size:15px;margin-top:8px">“${esc(d.quote)}”</div>
+        ${d.note ? `<div class="muted mt-8">${esc(d.note)}</div>` : ''}
+        ${d.photoUrl ? `<img class="prev-img" src="${d.photoUrl}" style="cursor:pointer" onclick="showImg('${d.photoUrl}')" alt="当日照片">` : ''}
+      ` : '<div class="sub mt-8">这一天还没有写总结，点击右上角可随时补录。</div>'}
+    </div>
+
+    <div class="mt-16">
+      <div class="row" style="justify-content:space-between;margin-bottom:8px">
+        <span class="sub" style="font-weight:600;color:var(--tx-2)">当日学时（共 ${totMin} 分钟 / ${fmtH(totMin)}）</span>
+        <button class="btn btn-line btn-xs" onclick="openSessionModal('${dateStr}')">+ 补录时长</button>
+      </div>
+      ${sess.length ? sess.map(s => `
+        <div class="ses-row">
+          <div class="row" style="gap:8px;min-width:0">
+            <span class="dot" style="background:${SUBJ_COL[s.subject] || '#315EFB'}"></span>
+            <b>${esc(s.subject)}</b>
+            <span class="badge b-sub" style="font-family:var(--mono)">${s.minutes}m</span>
+            ${s.note ? `<span class="sub" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(s.note)}</span>` : ''}
+          </div>
+          <button class="rec-del" onclick="delSession('${s.id}','${dateStr}')">${ICO.trash}</button>
+        </div>`).join('') : '<div class="sub">暂无计时记录</div>'}
+    </div>
+
+    <div class="mt-16">
+      <div class="sub" style="font-weight:600;color:var(--tx-2);margin-bottom:8px">当日学习打卡（${recs.length} 条）</div>
+      ${recs.length ? recs.map(recHtml).join('') : '<div class="sub">当日无考点打卡记录</div>'}
+    </div>
+  </div></div>`;
+}
+
+let calY = new Date().getFullYear(), calM = new Date().getMonth();
+function openHistoryCalendar(y = calY, m = calM) {
+  calY = y; calM = m; modalType = 'calendar';
+  const firstWd = new Date(y, m, 1).getDay();
+  const daysN = new Date(y, m + 1, 0).getDate();
+  const dm = activeDateCounts(), td = dstr();
+  let cells = ['日','一','二','三','四','五','六'].map(w => `<div class="cal-wd">${w}</div>`).join('');
+  for (let i = 0; i < firstWd; i++) cells += `<div></div>`;
+  for (let d = 1; d <= daysN; d++) {
+    const ds = `${y}-${pad(m + 1)}-${pad(d)}`;
+    const has = !!dm[ds];
+    cells += `<button class="cal-cell ${has ? 'has' : ''} ${ds === td ? 'today' : ''}" onclick="openDayDetail('${ds}')">
+      <span>${d}</span>${has ? '<i class="cal-dot"></i>' : ''}
+    </button>`;
+  }
+  const prevY = m === 0 ? y - 1 : y, prevM = m === 0 ? 11 : m - 1;
+  const nextY = m === 11 ? y + 1 : y, nextM = m === 11 ? 0 : m + 1;
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h">
+      <div class="row" style="gap:8px">
+        <button class="btn btn-line btn-xs" onclick="openHistoryCalendar(${prevY},${prevM})">‹</button>
+        <h3>${y} 年 ${m + 1} 月</h3>
+        <button class="btn btn-line btn-xs" onclick="openHistoryCalendar(${nextY},${nextM})">›</button>
+      </div>
+      <button class="icon-btn" onclick="closeModal()">${ICO.x}</button>
+    </div>
+    <div class="sub">绿底表示当日有打卡或总结，点任意日期可查看或补录</div>
+    <div class="cal-grid">${cells}</div>
+  </div></div>`;
+}
+
+/* ---------- 弹窗：A4 薄弱 / 错题复盘单打印 ---------- */
+function filterPrintTopics(subj, scope) {
+  return S.topics.filter(t => {
+    if (subj !== 'all' && t.subject !== subj) return false;
+    const s = st(t.id).state;
+    if (scope === 'weak') return s === 'weak';
+    if (scope === 'weak_learn') return s === 'weak' || s === 'learning';
+    return !!((S.notes[t.id]?.text || '').trim() || S.records.some(r => r.pointId === t.id));
+  });
+}
+function openPrintModal() {
+  modalType = 'print';
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>打印 A4 错题 / 薄弱复盘单</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+    <div class="row">
+      <div class="grow"><div class="sub" style="margin-bottom:4px">筛选科目</div>
+        <select id="pr-sub" class="field" onchange="updatePrintCount()">
+          <option value="all">全部科目</option>
+          ${S.subjects.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('')}
+        </select>
+      </div>
+      <div class="grow"><div class="sub" style="margin-bottom:4px">筛选范围</div>
+        <select id="pr-scope" class="field" onchange="updatePrintCount()">
+          <option value="weak_learn">薄弱 + 在学</option>
+          <option value="weak">仅薄弱考点</option>
+          <option value="all_notes">所有有笔记/记录考点</option>
+        </select>
+      </div>
+    </div>
+    <div class="row row-wrap mt-12" style="gap:16px;font-size:13px">
+      <label class="row" style="gap:6px;cursor:pointer"><input type="checkbox" id="pr-recs" checked> 附带打卡备注</label>
+      <label class="row" style="gap:6px;cursor:pointer"><input type="checkbox" id="pr-lines" checked> 附带手写订正区</label>
+    </div>
+    <div class="sub mt-12" id="pr-cnt"></div>
+    <button class="btn btn-pri btn-full mt-16" onclick="execPrint()">${ICO.print} 生成 A4 排版并打印 / 存 PDF</button>
+  </div></div>`;
+  updatePrintCount();
+}
+function updatePrintCount() {
+  const n = filterPrintTopics($('#pr-sub').value, $('#pr-scope').value).length;
+  $('#pr-cnt').textContent = n > 0 ? `当前匹配 ${n} 个考点（在打印窗口选「另存为 PDF」即可电子保存）` : '当前筛选下暂无匹配考点，可切换范围试试';
+}
+function execPrint() {
+  const sub = $('#pr-sub').value, scope = $('#pr-scope').value;
+  const incRecs = $('#pr-recs').checked, incLines = $('#pr-lines').checked;
+  const pts = filterPrintTopics(sub, scope);
+  if (!pts.length) return toast('当前筛选没有可打印的考点');
+
+  $('#print-sheet').innerHTML = `
+    <div class="pr-head">
+      <h1>2027 考研复盘单（共 ${pts.length} 项）</h1>
+      <span>11408 计算机考研 · 目标 ${esc(S.meta.target_score || '380')} · 生成于 ${dstr()}</span>
+    </div>
+    ${pts.map((t, idx) => {
+      const s = st(t.id), note = (S.notes[t.id]?.text || '').trim();
+      const recs = incRecs ? S.records.filter(r => r.pointId === t.id && r.note).slice(0, 3) : [];
+      const errTxt = (s.errorTags || []).length ? ' · 错因：' + s.errorTags.join(' / ') : '';
+      return `<div class="pr-item">
+        <div class="pr-item-h">
+          <span>${idx + 1}. [${esc(t.subject)}] ${esc(t.title)}</span>
+          <span style="font-size:9pt;font-weight:600">${STATES[s.state]} · 第 ${s.round || 1} 刷</span>
+        </div>
+        <div class="pr-meta">${esc(t.chapter)}${esc(errTxt)}</div>
+        ${note ? `<div class="pr-body"><strong>笔记：</strong>${esc(note)}</div>` : ''}
+        ${recs.map(r => `<div class="pr-body"><strong>[${fmtT(r.createdAt)}]</strong> ${esc(r.note)}</div>`).join('')}
+        ${incLines ? `<div class="pr-lines"><div class="pr-meta">手写订正 / 二刷思路：</div><div class="pr-line"></div><div class="pr-line"></div></div>` : ''}
+      </div>`;
+    }).join('')}`;
+  closeModal();
+  setTimeout(() => window.print(), 120);
+}
+
+/* ---------- 弹窗：记一笔学习 ---------- */
+let recSel = null, recPhoto = null, recState = 'learning', modalType = null;
+function openRecord(pointId) {
+  modalType = 'record'; recSel = pointId || null; recPhoto = null; recState = 'learning';
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>记一笔学习</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+    <div id="rsel"></div>
+    <input type="text" id="rq" class="field mt-8" placeholder="搜考点名称或科目…" oninput="recPick()">
+    <div class="pick-list" id="rpick"></div>
+    <div class="seg seg-3 mt-12" id="rst">
+      ${['learning', 'weak', 'mastered'].map(k => `<button data-k="${k}" onclick="recSt('${k}')">${STATES[k]}</button>`).join('')}
+    </div>
+    <textarea class="field mt-12" id="rnote" placeholder="今天推进了什么 / 卡在哪里（选填）"></textarea>
+    <label class="dropzone mt-12">${ICO.cam}<span>点击选图，或直接 Ctrl+V 粘贴截图</span><input type="file" accept="image/*" hidden onchange="recFile(this.files[0])"></label>
+    <img id="rprev" class="prev-img hidden" alt="预览">
+    <button class="btn btn-pri btn-full mt-16" id="rsave" onclick="saveRecord(event)">保存记录</button>
+  </div></div>`;
+  recSt('learning'); recSelShow();
+}
+function recSelShow() {
+  const t = recSel && topic(recSel);
+  $('#rsel').innerHTML = t ? `
+    <div class="row" style="padding:10px 12px;border-radius:12px;background:var(--bg-subtle)">
+      <div class="grow"><div style="font-weight:650;font-size:14px">${esc(t.title)}</div><div class="sub">${esc(t.subject)} · ${esc(t.chapter)}</div></div>
+      <button class="btn btn-line btn-sm" onclick="recSel=null;recSelShow()">更换</button>
+    </div>` : '<div class="sub">选择一个考点</div>';
+  $('#rq').style.display = t ? 'none' : '';
+  $('#rpick').style.display = t ? 'none' : '';
+  if (!t) recPick();
+}
+function recPick() {
+  const kw = $('#rq').value.trim().toLowerCase();
+  let list = S.topics.filter(t => !kw || t.title.toLowerCase().includes(kw) || t.chapter.toLowerCase().includes(kw) || t.subject.toLowerCase().includes(kw));
+  if (!kw) {
+    const act = S.topics.filter(t => ['learning', 'weak'].includes(st(t.id).state));
+    list = [...act, ...list.filter(t => !act.includes(t))];
+  }
+  $('#rpick').innerHTML = list.slice(0, 40).map(t => `
+    <button class="pick-opt" onclick="recSel='${t.id}';recSelShow()">
+      <span style="font-weight:500">${esc(t.title)}</span>
+      <span class="badge b-sub">${esc(t.subject)}</span>
+    </button>`).join('') || '<div class="empty">无匹配考点</div>';
+}
+function recSt(k) { recState = k; document.querySelectorAll('#rst button').forEach(b => b.className = b.dataset.k === k ? 'on-' + k : ''); }
+async function recFile(f) {
+  if (!f) return;
+  try { recPhoto = await compress(f); const p = $('#rprev'); p.src = recPhoto; p.classList.remove('hidden'); }
+  catch (e) { toast(e.message); }
+}
+async function saveRecord(ev) {
+  if (!recSel) return toast('请先选择一个考点');
+  const btn = $('#rsave'); btn.disabled = true; btn.textContent = '保存中…';
+  try {
+    let photoId = null;
+    if (recPhoto) photoId = (await uploadPhoto(recPhoto, 'rec')).photoId;
+    const r = await api('/api/records', 'POST', { pointId: recSel, state: recState, note: $('#rnote').value, photoId });
+    S.records.unshift(r.record); S.status[recSel] = r.status;
+    burst(ev); closeModal(); render(false); toast('打卡成功！继续冲');
+  } catch (e) { toast(e.message); btn.disabled = false; btn.textContent = '保存记录'; }
+}
+async function delRecord(id) {
+  if (!confirm('确定删除这条记录？')) return;
+  try { await api('/api/records/' + id, 'DELETE'); S.records = S.records.filter(r => r.id !== id); render(false); toast('已删除'); }
+  catch (e) { toast(e.message); }
+}
+
+/* ---------- 弹窗：每日总结 ---------- */
+let dayPhoto = null, dayTargetDate = null;
+function openDay(targetDate = null) {
+  modalType = 'day'; dayTargetDate = targetDate || dstr(); dayPhoto = null;
+  const d = S.days[dayTargetDate];
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>每日总结 · ${dayTargetDate}</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+    <input type="text" id="dq" class="field" placeholder="这一天一句话（例：高数极限破冰 + 单词清零）" value="${esc(d ? d.quote : '')}">
+    <textarea class="field mt-12" id="dn" placeholder="完成了什么、下一步补什么（选填）">${esc(d ? d.note : '')}</textarea>
+    <label class="dropzone mt-12">${ICO.cam}<span>添加照片，或 Ctrl+V 粘贴截图</span><input type="file" accept="image/*" hidden onchange="dayFile(this.files[0])"></label>
+    <img id="dprev" class="prev-img ${d && d.photoUrl ? '' : 'hidden'}" src="${d && d.photoUrl ? d.photoUrl : ''}" alt="预览">
+    <button class="btn btn-pri btn-full mt-16" id="dsave" onclick="saveDay(event)">保存总结</button>
+  </div></div>`;
+}
+async function dayFile(f) {
+  if (!f) return;
+  try { dayPhoto = await compress(f); const p = $('#dprev'); p.src = dayPhoto; p.classList.remove('hidden'); }
+  catch (e) { toast(e.message); }
+}
+async function saveDay(ev) {
+  const btn = $('#dsave'); btn.disabled = true; btn.textContent = '保存中…';
+  try {
+    const dt = dayTargetDate || dstr();
+    const body = { quote: $('#dq').value, note: $('#dn').value };
+    if (dayPhoto) body.photoId = (await uploadPhoto(dayPhoto, 'day')).photoId;
+    const r = await api('/api/days/' + dt, 'POST', body);
+    S.days[dt] = r.day; burst(ev); closeModal(); render(false); toast(`${dt} 总结已保存`);
+  } catch (e) { toast(e.message); btn.disabled = false; btn.textContent = '保存总结'; }
+}
+function closeModal() { modalType = null; $('#modal').innerHTML = ''; }
+
+/* ---------- 页面：每周测验（周测卷生成、作答、自动判分、打印） ---------- */
+function vExams() {
+  if (UI.examId) {
+    const ex = (S.exams || []).find(x => x.id === UI.examId);
+    if (ex) return vExamRunner(ex);
+    UI.examId = null;
+  }
+  const w = curWeek();
+  const recentRecs = S.records.filter(r => (Date.now() - (r.createdAt || 0)) <= 7 * 864e5).length;
+  const recentDays = Object.keys(S.days).filter(d => (Date.now() - new Date(d + 'T00:00:00').getTime()) <= 7 * 864e5).length;
+  const graded = (S.exams || []).filter(e => e.status === 'graded' && e.score >= 0);
+  const avgScore = graded.length ? (graded.reduce((a, b) => a + (b.score / (b.totalScore || 100) * 100), 0) / graded.length).toFixed(0) : '--';
+
+  return `
+  <div class="card anim-stagger" style="--i:0;margin-bottom:15px">
+    <div class="row row-wrap" style="justify-content:space-between;gap:14px">
+      <div class="grow" style="min-width:240px">
+        <div class="row" style="gap:8px">
+          <span class="badge b-sub">第 ${w.week} 周</span>
+          <span class="badge ${S.ai.configured ? 'b-mastered' : 'b-todo'}">${S.ai.configured ? 'AI 一键出卷已就绪' : '免配置 / 可接 AI'}</span>
+        </div>
+        <h2 style="margin:8px 0 4px;font-size:19px;letter-spacing:-0.02em">每周专属测验卷</h2>
+        <div class="muted">近 7 天已沉淀 <b>${recentDays}</b> 天总结、<b>${recentRecs}</b> 条打卡记录 · 历史均分 <b style="font-family:var(--mono)">${avgScore}${avgScore !== '--' ? '%' : ''}</b></div>
+      </div>
+      <div class="row row-wrap" style="gap:8px">
+        <button class="btn btn-pri" onclick="openGenExamModal()">${ICO.spark} 生成本周试卷</button>
+        <button class="btn btn-line" onclick="openAiConfigModal()">${ICO.gear} AI 接口配置</button>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:12px">
+    ${(S.exams || []).length ? S.exams.map((ex, idx) => {
+      const qs = ex.paper?.questions || [];
+      const isGraded = ex.status === 'graded' && ex.score >= 0;
+      return `<div class="exam-card anim-stagger" style="--i:${Math.min(idx + 1, 6)}">
+        <div class="row row-wrap" style="justify-content:space-between;align-items:flex-start;gap:12px">
+          <div class="grow" style="min-width:240px">
+            <div class="row row-wrap" style="gap:7px">
+              <span class="badge b-sub">第 ${ex.week} 周</span>
+              <span class="badge ${isGraded ? 'b-mastered' : 'b-learning'}">${isGraded ? '已交卷' : '待作答'}</span>
+              <span class="sub" style="font-family:var(--mono)">${esc(ex.dateFrom)} ~ ${esc(ex.dateTo)} · ${qs.length} 题 · ${ex.paper?.durationMin || 30} 分钟</span>
+            </div>
+            <div style="font-size:16px;font-weight:720;margin-top:8px;letter-spacing:-0.015em">${esc(ex.title)}</div>
+            ${ex.scopeText ? `<div class="muted mt-8" style="margin-top:4px">${esc(ex.scopeText)}</div>` : ''}
+          </div>
+          <div style="text-align:right;flex-shrink:0">
+            ${isGraded ? `<div class="exam-score">${ex.score}<span style="font-size:13px;color:var(--tx-3);font-weight:600"> / ${ex.totalScore}</span></div>` : `<div class="sub">满分 ${ex.totalScore} 分</div>`}
+          </div>
+        </div>
+        <div class="row row-wrap mt-12" style="justify-content:space-between;padding-top:12px;border-top:1px solid var(--border)">
+          <div class="row" style="gap:8px">
+            <button class="btn ${isGraded ? 'btn-soft' : 'btn-pri'} btn-sm" onclick="openExam('${ex.id}')">${isGraded ? '查看解析与复盘' : '开始作答'}</button>
+            <button class="btn btn-line btn-sm" onclick="openPrintExamModal('${ex.id}')">${ICO.print} 打印 A4 卷</button>
+          </div>
+          <button class="rec-del" title="删除试卷" onclick="delExam('${ex.id}')">${ICO.trash}</button>
+        </div>
+      </div>`;
+    }).join('') : `<div class="card empty">还没有生成过周测卷，点击上方「生成本周试卷」开始第一场周测吧！</div>`}
+  </div>`;
+}
+
+function openExam(id) {
+  tab = 'exams';
+  UI.examId = id;
+  const ex = (S.exams || []).find(x => x.id === id);
+  UI.examDraft = { ...((ex && ex.answers && ex.answers.user) || {}) };
+  render(false);
+  window.scrollTo(0, 0);
+}
+
+function fmtAnalysis(text) {
+  return esc(text || '').replace(/(^|\n)(【[^】\n]{2,18}】)/g, '$1<span class="q-ana-sec">$2</span>');
+}
+
+function vExamRunner(ex) {
+  const qs = ex.paper?.questions || [];
+  const isGraded = ex.status === 'graded';
+  const draft = UI.examDraft || {};
+  const subjScores = (ex.answers && ex.answers.subjScores) || {};
+  const answered = qs.filter(q => String(draft[q.id] || '').trim()).length;
+
+  return `
+  <div class="exam-bar">
+    <div class="row" style="gap:10px;min-width:0">
+      <button class="btn btn-line btn-sm" onclick="UI.examId=null;render(false)">← 返回列表</button>
+      <div style="min-width:0">
+        <div style="font-weight:720;font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(ex.title)}</div>
+        <div class="sub">${isGraded ? `已判分 · 得分 ${ex.score} / ${ex.totalScore}` : `已作答 ${answered} / ${qs.length} 题 · 建议 ${ex.paper?.durationMin || 30} 分钟`}</div>
+      </div>
+    </div>
+    <div class="row" style="gap:8px">
+      <button class="btn btn-line btn-sm" onclick="openPrintExamModal('${ex.id}')">${ICO.print} 打印</button>
+      ${isGraded
+        ? `<button class="btn btn-soft btn-sm" onclick="resetExam('${ex.id}')">重做一次</button>`
+        : `<button class="btn btn-pri btn-sm" onclick="submitExam('${ex.id}',event)">交卷判分</button>`}
+    </div>
+  </div>
+
+  ${ex.scopeText ? `<div class="card" style="margin-bottom:13px;padding:13px 16px"><span class="sub" style="font-weight:600">本卷命题范围：</span><span class="muted">${esc(ex.scopeText)}</span></div>` : ''}
+
+  ${qs.map((q, idx) => {
+    const ua = draft[q.id] || '';
+    const isChoice = q.type === 'choice';
+    const ca = String(q.answer || '').trim().toUpperCase().slice(0, 1);
+    const uaLetter = String(ua).trim().toUpperCase().slice(0, 1);
+    const isRight = isChoice && isGraded && uaLetter === ca;
+    const isWrong = isChoice && isGraded && uaLetter !== ca;
+    const mySubjScore = subjScores[q.id];
+    const hasTopic = q.pointId && topic(q.pointId);
+
+    return `<div class="q-card">
+      <div class="row row-wrap" style="justify-content:space-between;gap:8px">
+        <div class="row row-wrap" style="gap:6px">
+          <span class="badge b-sub" style="font-family:var(--mono)">第 ${idx + 1} 题</span>
+          <span class="badge b-sub">${esc(q.subject)}</span>
+          ${q.pointTitle ? `<span class="sub">${esc(q.pointTitle)}</span>` : ''}
+        </div>
+        <div class="row" style="gap:6px">
+          ${isGraded && isChoice ? `<span class="badge ${isRight ? 'b-mastered' : 'b-weak'}">${isRight ? '✓ 正确 +' + q.points : '✗ 错误 0'}</span>` : ''}
+          ${isGraded && !isChoice ? `<span class="badge b-learning">自评 ${mySubjScore !== undefined ? mySubjScore : '?'} / ${q.points} 分</span>` : `<span class="sub" style="font-family:var(--mono)">${q.points} 分</span>`}
+        </div>
+      </div>
+      <div class="q-stem">${esc(q.stem)}</div>
+
+      ${isChoice ? `<div class="q-opts">
+        ${(q.options || []).map((opt, oi) => {
+          const letter = ['A', 'B', 'C', 'D', 'E'][oi] || String(oi + 1);
+          let cls = '';
+          if (isGraded) {
+            if (letter === ca) cls = 'correct';
+            else if (letter === uaLetter) cls = 'wrong';
+          } else if (letter === uaLetter) {
+            cls = 'picked';
+          }
+          return `<button class="q-opt ${cls}" ${isGraded ? 'disabled' : ''} onclick="pickExamOpt('${q.id}','${letter}')">
+            <span style="flex:1">${esc(opt)}</span>
+          </button>`;
+        }).join('')}
+      </div>` : `
+        <textarea class="field mt-12" ${isGraded ? 'readonly' : ''} placeholder="在此写下你的改错、翻译、推导步骤或代码思路…" oninput="UI.examDraft['${q.id}']=this.value">${esc(ua)}</textarea>
+      `}
+
+      ${isGraded ? `
+        <div class="q-ans-box">
+          <div class="q-ans-head">
+            <strong>参考答案：</strong>
+            ${isChoice ? `<span class="badge b-mastered" style="font-family:var(--mono)">${esc(ca)}</span>` : ''}
+            ${isChoice && isWrong ? `<span class="badge b-weak" style="font-family:var(--mono)">你的选择：${esc(uaLetter || '未选')}</span>` : ''}
+          </div>
+          ${!isChoice ? `<div class="q-ans-val">${esc(q.answer)}</div>` : ''}
+          ${q.analysis ? `<div class="q-ana-wrap">${fmtAnalysis(q.analysis)}</div>` : ''}
+          <div class="row row-wrap mt-12" style="justify-content:space-between;gap:8px;padding-top:10px;border-top:1px solid var(--border)">
+            ${!isChoice ? `<div class="row row-wrap" style="gap:6px">
+              <span class="sub">主观题自评：</span>
+              ${[0, Math.round(q.points * 0.25), Math.round(q.points * 0.5), Math.round(q.points * 0.75), q.points].filter((v, i, a) => a.indexOf(v) === i).map(sc => `<button class="chip ${Number(mySubjScore) === sc ? 'on' : ''}" onclick="rateSubj('${ex.id}','${q.id}',${sc})">${sc === q.points ? `满分 ${sc}` : `${sc} 分`}</button>`).join('')}
+              <input class="q-score-inp" type="number" min="0" max="${q.points}" step="1" placeholder="自填" value="${mySubjScore !== undefined ? mySubjScore : ''}" onchange="rateSubj('${ex.id}','${q.id}',Math.max(0,Math.min(${q.points},Number(this.value)||0)))">
+            </div>` : '<span></span>'}
+            ${hasTopic ? `<button class="btn btn-soft btn-xs" onclick="markWeakFromExam('${q.pointId}')">${st(q.pointId).state === 'weak' ? '已在薄弱清单 ✓' : '+ 标为薄弱考点'}</button>` : ''}
+          </div>
+        </div>` : ''}
+    </div>`;
+  }).join('')}
+
+  ${!isGraded ? `<div class="mt-16"><button class="btn btn-pri btn-full" style="padding:13px" onclick="submitExam('${ex.id}',event)">完成全部题目 · 立即交卷判分</button></div>` : ''}`;
+}
+
+function pickExamOpt(qid, letter) {
+  UI.examDraft[qid] = letter;
+  render(false);
+}
+async function submitExam(eid, ev) {
+  try {
+    const r = await api(`/api/exams/${eid}/submit`, 'POST', { answers: UI.examDraft });
+    const ex = S.exams.find(x => x.id === eid);
+    if (ex) { ex.score = r.score; ex.totalScore = r.totalScore; ex.answers = r.answers; ex.status = 'graded'; ex.submittedAt = r.submittedAt; }
+    burst(ev); render(false); window.scrollTo({ top: 0, behavior: 'smooth' });
+    toast(`交卷完成！客观题已自动判分（当前 ${r.score} / ${r.totalScore} 分）`);
+  } catch (e) { toast(e.message); }
+}
+async function rateSubj(eid, qid, pts) {
+  const ex = S.exams.find(x => x.id === eid); if (!ex) return;
+  const curSubj = { ...((ex.answers && ex.answers.subjScores) || {}), [qid]: pts };
+  try {
+    const r = await api(`/api/exams/${eid}/submit`, 'POST', { answers: UI.examDraft, subjScores: curSubj });
+    ex.score = r.score; ex.totalScore = r.totalScore; ex.answers = r.answers;
+    render(false); toast(`已更新总分：${r.score} / ${r.totalScore}`);
+  } catch (e) { toast(e.message); }
+}
+async function resetExam(eid) {
+  if (!confirm('清空作答记录并重新做这套卷子？')) return;
+  try {
+    await api(`/api/exams/${eid}/reset`, 'POST', {});
+    const ex = S.exams.find(x => x.id === eid);
+    if (ex) { ex.status = 'ready'; ex.score = -1; ex.answers = {}; }
+    UI.examDraft = {}; render(false); toast('已重置，开始重做');
+  } catch (e) { toast(e.message); }
+}
+async function delExam(eid) {
+  if (!confirm('确定删除这份周测卷？')) return;
+  try {
+    await api('/api/exams/' + eid, 'DELETE');
+    S.exams = S.exams.filter(x => x.id !== eid);
+    if (UI.examId === eid) UI.examId = null;
+    render(false); toast('已删除试卷');
+  } catch (e) { toast(e.message); }
+}
+async function markWeakFromExam(pid) {
+  try {
+    const r = await api('/api/topic/' + pid, 'POST', { state: 'weak' });
+    S.status[pid] = r.status; render(false); toast('已加入「薄弱」考点清单！');
+  } catch (e) { toast(e.message); }
+}
+
+/* ---------- 弹窗：生成本周试卷（AI 一键出卷 + 免配置提示词导入） ---------- */
+let genMode = 'ai', cachedCtx = null;
+async function openGenExamModal(mode = null) {
+  modalType = 'genExam';
+  genMode = mode || (S.ai.configured ? 'ai' : 'prompt');
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>生成本周专属试卷</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+    <div class="seg" style="grid-template-columns:1fr 1fr">
+      <button class="${genMode === 'ai' ? 'on-todo' : ''}" onclick="openGenExamModal('ai')">AI 一键出卷</button>
+      <button class="${genMode === 'prompt' ? 'on-todo' : ''}" onclick="openGenExamModal('prompt')">免 Key 提示词导入</button>
+    </div>
+
+    <div class="row mt-12">
+      <div class="grow"><div class="sub" style="margin-bottom:4px">取材范围</div>
+        <select id="gx-days" class="field" onchange="refreshExamCtx()">
+          <option value="7">近 7 天学习内容</option>
+          <option value="14">近 14 天学习内容</option>
+          <option value="30">近 30 天（月测）</option>
+        </select>
+      </div>
+      <div class="grow"><div class="sub" style="margin-bottom:4px">题量</div>
+        <select id="gx-cnt" class="field" onchange="refreshExamCtx()">
+          <option value="10">10 题轻测 (~25m)</option>
+          <option value="12" selected>12 题标准 (~35m)</option>
+          <option value="16">16 题强化 (~50m)</option>
+        </select>
+      </div>
+    </div>
+    <div class="sub mt-8" id="gx-stat">正在汇总本周学习记录…</div>
+
+    ${genMode === 'ai' ? `
+      <div class="mt-12" style="padding:12px;border-radius:12px;background:var(--bg-subtle);border:1px solid var(--border)">
+        ${S.ai.configured
+          ? `<div class="row" style="justify-content:space-between"><span class="sub">当前模型：<b>${esc(S.ai.model)}</b></span><button class="btn btn-ghost btn-xs" onclick="openAiConfigModal()">修改</button></div>`
+          : `<div class="row" style="justify-content:space-between;gap:8px"><span class="sub">尚未配置 AI Key（可用魔搭免费额度或 DeepSeek）</span><button class="btn btn-soft btn-xs" onclick="openAiConfigModal()">立即配置</button></div>`}
+      </div>
+      <button class="btn btn-pri btn-full mt-16" id="gx-go" ${S.ai.configured ? '' : 'disabled'} onclick="runAiGenerate(event)">${ICO.spark} 立即生成本周试卷</button>
+    ` : `
+      <div class="sub mt-12">第 1 步：复制已自动打包好「本周全部打卡 + 错题」的出题指令，发给任意 AI（或直接发给对话里的助手）</div>
+      <button class="btn btn-soft btn-full mt-8" onclick="copyExamPrompt()">${ICO.copy} 复制本周出题提示词</button>
+      <div class="sub mt-12">第 2 步：把 AI 返回的 JSON 粘贴到下方，即可变成可交互答题卷</div>
+      <textarea id="gx-json" class="field mt-8" style="min-height:110px;font-family:var(--mono);font-size:12px" placeholder='{"title":"第 2 周专属周测卷","questions":[...]}'></textarea>
+      <button class="btn btn-pri btn-full mt-12" onclick="importExamJson(event)">导入并打开试卷</button>
+    `}
+  </div></div>`;
+  refreshExamCtx();
+}
+async function refreshExamCtx() {
+  try {
+    const d = $('#gx-days')?.value || 7, c = $('#gx-cnt')?.value || 12;
+    cachedCtx = await api(`/api/exams/context?days=${d}&count=${c}`);
+    if ($('#gx-stat')) $('#gx-stat').textContent = `已自动抓取：${cachedCtx.dateFrom} ~ ${cachedCtx.dateTo}（${cachedCtx.counts.days} 天总结 · ${cachedCtx.counts.records} 条打卡 · ${cachedCtx.counts.activeTopics} 个在学/薄弱考点）`;
+  } catch (e) { if ($('#gx-stat')) $('#gx-stat').textContent = e.message; }
+}
+function copyExamPrompt() {
+  if (!cachedCtx) return toast('仍在汇总数据，请稍等 1 秒');
+  copyText(cachedCtx.prompt);
+  toast('出题提示词已复制！直接粘贴给 AI 即可');
+}
+async function runAiGenerate(ev) {
+  const btn = $('#gx-go'); btn.disabled = true; btn.innerHTML = `<span class="spin"></span> AI 正在结合本周笔记命题（约 15–30 秒）…`;
+  try {
+    const r = await api('/api/exams/generate', 'POST', { days: Number($('#gx-days').value || 7), count: Number($('#gx-cnt').value || 12) });
+    S.exams.unshift(r.exam);
+    burst(ev); closeModal(); openExam(r.exam.id); toast('本周专属试卷已生成！');
+  } catch (e) { toast(e.message); btn.disabled = false; btn.innerHTML = `${ICO.spark} 立即生成本周试卷`; }
+}
+async function importExamJson(ev) {
+  const raw = ($('#gx-json')?.value || '').trim();
+  if (!raw) return toast('请先粘贴试卷 JSON');
+  try {
+    const m = raw.match(/```(?:json)?\s*(\{[\s\S]*\})\s*```/);
+    const paper = JSON.parse(m ? m[1] : raw);
+    const r = await api('/api/exams', 'POST', { paper, days: Number($('#gx-days')?.value || 7) });
+    S.exams.unshift(r.exam);
+    burst(ev); closeModal(); openExam(r.exam.id); toast('试卷导入成功！');
+  } catch (e) { toast('JSON 解析失败：' + e.message); }
+}
+
+/* ---------- 弹窗：AI 出题接口配置 ---------- */
+function openAiConfigModal() {
+  modalType = 'aiConfig';
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>AI 一键出卷接口配置</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+    <div class="sub">快捷填充常用接口（兼容所有 OpenAI 格式 API，Key 仅保存在本地数据库）</div>
+    <div class="chips mt-8">
+      <button class="chip" onclick="fillAiPreset('https://api-inference.modelscope.cn/v1','Qwen/Qwen2.5-72B-Instruct')">魔搭 ModelScope（免费）</button>
+      <button class="chip" onclick="fillAiPreset('https://api.deepseek.com/v1','deepseek-chat')">DeepSeek</button>
+      <button class="chip" onclick="fillAiPreset('https://dashscope.aliyuncs.com/compatible-mode/v1','qwen-plus')">通义千问</button>
+    </div>
+    <div class="sub mt-12" style="margin-bottom:4px">API Base URL</div>
+    <input id="ai-url" class="field" placeholder="https://api.deepseek.com/v1" value="${esc(S.ai.baseUrl || '')}">
+    <div class="sub mt-12" style="margin-bottom:4px">模型名称 (Model)</div>
+    <input id="ai-mod" class="field" placeholder="deepseek-chat" value="${esc(S.ai.model || '')}">
+    <div class="sub mt-12" style="margin-bottom:4px">API Key ${S.ai.configured ? '（已保存，留空表示不修改）' : ''}</div>
+    <input id="ai-key" type="password" class="field" placeholder="sk-...">
+    <button class="btn btn-pri btn-full mt-16" onclick="saveAiConfig()">保存配置</button>
+  </div></div>`;
+}
+function fillAiPreset(u, m) { if ($('#ai-url')) $('#ai-url').value = u; if ($('#ai-mod')) $('#ai-mod').value = m; }
+async function saveAiConfig() {
+  const baseUrl = $('#ai-url').value.trim(), model = $('#ai-mod').value.trim(), apiKey = $('#ai-key').value.trim();
+  if (!baseUrl || !model) return toast('请填写 Base URL 和模型名称');
+  try {
+    const body = { ai_base_url: baseUrl, ai_model: model };
+    if (apiKey) body.ai_api_key = apiKey;
+    await api('/api/meta', 'POST', body);
+    S.ai = { baseUrl, model, configured: !!(apiKey || S.ai.configured) };
+    closeModal(); render(false); toast('AI 出题配置已保存');
+  } catch (e) { toast(e.message); }
+}
+
+/* ---------- 弹窗：A4 打印周测卷（空白卷 / 解析卷） ---------- */
+function openPrintExamModal(eid) {
+  modalType = 'printExam';
+  const ex = (S.exams || []).find(x => x.id === eid); if (!ex) return;
+  $('#modal').innerHTML = `<div class="mask" onclick="if(event.target===this)closeModal()"><div class="sheet">
+    <div class="sheet-h"><h3>打印 A4 周测卷</h3><button class="icon-btn" onclick="closeModal()">${ICO.x}</button></div>
+    <div class="muted">${esc(ex.title)}（共 ${(ex.paper?.questions||[]).length} 题，满分 ${ex.totalScore} 分）</div>
+    <div class="row mt-16" style="gap:10px">
+      <button class="btn btn-pri grow" onclick="execPrintExam('${eid}',false)">${ICO.print} 空白测试卷</button>
+      <button class="btn btn-line grow" onclick="execPrintExam('${eid}',true)">${ICO.print} 含答案解析卷</button>
+    </div>
+  </div></div>`;
+}
+function execPrintExam(eid, withAns) {
+  const ex = (S.exams || []).find(x => x.id === eid); if (!ex) return;
+  const qs = ex.paper?.questions || [];
+  $('#print-sheet').innerHTML = `
+    <div class="pr-head">
+      <h1>${esc(ex.title)}</h1>
+      <span>满分 ${ex.totalScore} 分 · 建议 ${ex.paper?.durationMin || 30} 分钟 · ${withAns ? '教师解析版' : '自测空白卷'}</span>
+    </div>
+    ${ex.scopeText ? `<div class="pr-meta" style="margin-bottom:12px">命题范围：${esc(ex.scopeText)}</div>` : ''}
+    ${qs.map((q, idx) => `<div class="pr-item">
+      <div class="pr-item-h">
+        <span>${idx + 1}. [${esc(q.subject)}] (${q.points} 分)</span>
+        <span style="font-size:9pt;font-weight:400;color:#52525B">${esc(q.pointTitle || '')}</span>
+      </div>
+      <div class="pr-body">${esc(q.stem)}</div>
+      ${q.type === 'choice' ? `<div class="pr-body" style="margin-top:4px">${(q.options || []).map(o => esc(o)).join('\n')}</div>` : (!withAns ? `<div class="pr-lines"><div class="pr-line"></div><div class="pr-line"></div><div class="pr-line"></div></div>` : '')}
+      ${withAns ? `<div class="pr-body" style="margin-top:6px;padding-top:6px;border-top:1px dashed #A1A1AA"><strong>答案：</strong>${esc(q.answer)}\n<strong>精讲解析：</strong>\n${esc(q.analysis || '')}</div>` : ''}
+    </div>`).join('')}`;
+  closeModal();
+  setTimeout(() => window.print(), 120);
+}
+
+/* ---------- 页面 3：我的 / 进度与计划 ---------- */
+function vMe() {
+  const c = counts(), total = S.topics.length || 1, w = curWeek();
+  const plan = UI.planAll ? S.plan : S.plan.filter(p => p.week >= Math.max(1, w.week - 1) && p.week <= w.week + 4);
+  const doneWeeks = S.plan.filter(p => p.done).length;
+  const totalLoggedMins = (S.sessions || []).reduce((a, b) => a + (b.minutes || 0), 0);
+
+  return `
+  <div class="me-grid">
+    <div style="display:flex;flex-direction:column;gap:15px">
+      <div class="card anim-stagger" style="--i:0">
+        <div class="card-h">
+          <h2 class="card-title">总复习进度</h2>
+          <span class="sub" style="font-family:var(--mono)">${c.mastered}/${total} · 累计 ${fmtH(totalLoggedMins)}</span>
+        </div>
+        <div class="bar" style="height:10px">
+          <i style="width:${c.mastered/total*100}%;background:var(--ok)"></i>
+          <i style="width:${c.learning/total*100}%;background:var(--warn)"></i>
+          <i style="width:${c.weak/total*100}%;background:var(--bad)"></i>
+        </div>
+        <div class="mt-16">
+          ${S.subjects.map(s => {
+            const m = SUBJ_META[s] || { col: '#315EFB', soft: 'rgba(49,94,251,0.12)', bd: 'rgba(49,94,251,0.28)', icon: '•' };
+            const l = S.topics.filter(t => t.subject === s), k = counts(l), n = l.length || 1;
+            const subMins = (S.sessions || []).filter(x => x.subject === s).reduce((a, b) => a + (b.minutes || 0), 0);
+            return `<div class="subj-row">
+              <div class="row" style="justify-content:space-between">
+                <div class="row" style="gap:8px">
+                  <span class="subj-emblem" style="--sc:${m.col};--sc-soft:${m.soft};--sc-bd:${m.bd};width:22px;height:22px;font-size:10.5px">${m.icon}</span>
+                  <b>${esc(s)}</b>
+                  ${subMins ? `<span class="badge b-sub" style="font-family:var(--mono)">已学 ${fmtH(subMins)}</span>` : ''}
+                </div>
+                <span class="sub">掌握 ${k.mastered} · 在学 ${k.learning} · 薄弱 ${k.weak} / ${n}</span>
+              </div>
+              <div class="bar mt-8">
+                <i style="width:${k.mastered/n*100}%;background:${m.col}"></i>
+                <i style="width:${k.learning/n*100}%;background:${m.col};opacity:.35"></i>
+                <i style="width:${k.weak/n*100}%;background:var(--bad)"></i>
+              </div>
+            </div>`;
+          }).join('')}
+        </div>
+      </div>
+
+      <div class="card anim-stagger" style="--i:1">
+        <div class="card-h"><h2 class="card-title">目标与外观</h2></div>
+        <div class="row" style="justify-content:space-between;padding:4px 0">
+          <div><div style="font-weight:600">目标总分</div><div class="sub">11408：数学一 · 408 · 英语一 · 政治</div></div>
+          <input type="text" inputmode="numeric" class="field" style="width:92px;text-align:center;font-family:var(--mono);font-weight:700" value="${esc(S.meta.target_score || '380')}" onchange="setMeta('target_score',this.value.trim()||'380')">
+        </div>
+        <div class="row mt-12" style="justify-content:space-between;padding:12px 0 4px;border-top:1px solid var(--border)">
+          <div><div style="font-weight:600">目标初试日期</div><div class="sub">倒计时自动同步</div></div>
+          <input type="date" class="field" style="width:auto" value="${esc(S.meta.exam_date || '')}" onchange="setMeta('exam_date',this.value)">
+        </div>
+        <div class="row mt-12" style="justify-content:space-between;padding:12px 0 2px;border-top:1px solid var(--border)">
+          <div><div style="font-weight:600">主题强调色</div><div class="sub">随心情一键切换</div></div>
+          <div class="swatches">
+            <button class="swatch" data-ac="blue" style="background:#315EFB" title="宝石蓝" onclick="applyAccent('blue');toast('已切换：宝石蓝')"></button>
+            <button class="swatch" data-ac="pine" style="background:#0D9468" title="森林绿" onclick="applyAccent('pine');toast('已切换：森林绿')"></button>
+            <button class="swatch" data-ac="iris" style="background:#6D4AFF" title="暮光紫" onclick="applyAccent('iris');toast('已切换：暮光紫')"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card anim-stagger" style="--i:2">
+        <div class="card-h"><h2 class="card-title">工具、备份与手机同步</h2></div>
+        <div class="row row-wrap">
+          <button class="btn btn-pri btn-sm" onclick="openPrintModal()">${ICO.print} 打印 A4 复盘单</button>
+          <a class="btn btn-line btn-sm" href="/api/export" download style="text-decoration:none">${ICO.dl} 导出备份</a>
+          <label class="btn btn-line btn-sm">${ICO.ul} 导入备份<input type="file" accept=".json" hidden onchange="importFile(this.files[0])"></label>
+        </div>
+        <div class="lan-box">
+          <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(S.server.lanUrl)}</span>
+          <button class="btn btn-soft btn-sm" onclick="copyText('${esc(S.server.lanUrl)}')">${ICO.copy} 复制</button>
+        </div>
+        <div class="sub mt-8">所有记录实时存进电脑本地数据库 kaoyan.db，手机连同一 Wi-Fi 打开上方地址即同步。</div>
+      </div>
+    </div>
+
+    <div class="card anim-stagger" style="--i:1">
+      <div class="card-h">
+        <h2 class="card-title">53 周复习规划</h2>
+        <span class="sub">已完成 ${doneWeeks} / ${S.plan.length} 周</span>
+      </div>
+      <div class="timeline">
+        ${plan.map(p => {
+          const wt = Object.values(p.h || {}).reduce((a, b) => a + b, 0);
+          const wl = weekLoggedMins(p);
+          return `<div class="wk ${p.week === w.week ? 'cur' : ''}">
+            <button class="wk-chk ${p.done ? 'on' : ''}" onclick="togglePlan(${p.week},${!p.done},event)" aria-label="标记第${p.week}周完成">${p.done ? ICO.check : ''}</button>
+            <div class="grow">
+              <div class="row" style="justify-content:space-between;gap:6px">
+                <div style="font-weight:650;font-size:13.5px">第 ${p.week} 周 ${p.week === w.week ? '<span class="badge" style="background:var(--accent);color:#fff;margin-left:4px">本周</span>' : ''}</div>
+                <span class="sub" style="font-family:var(--mono)">${p.start} · ${wt}h</span>
+              </div>
+              <div style="font-size:13.5px;margin-top:3px;color:var(--tx-2)">${esc(p.theme)}</div>
+              <div class="wk-hrs">
+                ${wl.total > 0 ? `<span class="hr-pill done">已学 ${fmtH(wl.total)}</span>` : ''}
+                ${sortHrs(p.h).map(([k, v]) => `<span class="hr-pill">${esc(k)} ${v}h</span>`).join('')}
+              </div>
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+      <button class="btn btn-line btn-full mt-12" onclick="UI.planAll=!UI.planAll;render(false)">${UI.planAll ? '收起，只看近几周' : '展开全部 ' + S.plan.length + ' 周规划'}</button>
+    </div>
+  </div>`;
+}
+
+async function togglePlan(week, done, ev) {
+  try {
+    await api('/api/plan/' + week, 'POST', { done });
+    S.plan.find(p => p.week === week).done = done;
+    if (done) { burst(ev); toast(`第 ${week} 周已完成！`); }
+    render(false);
+  } catch (e) { toast(e.message); }
+}
+async function setMeta(k, v) {
+  try { await api('/api/meta', 'POST', { [k]: v }); S.meta[k] = v; render(false); toast('设置已保存'); }
+  catch (e) { toast(e.message); }
+}
+async function importFile(f) {
+  if (!f) return;
+  try {
+    const j = JSON.parse(await f.text());
+    const r = await api('/api/import', 'POST', j);
+    await load(); render(true); const m = r.merged;
+    toast(`已合并：状态 ${m.status} · 笔记 ${m.notes} · 记录 ${m.records} · 总结 ${m.days} · 时长 ${m.sessions || 0}`);
+  } catch (e) { toast('导入失败：' + e.message); }
+}
+
+/* ---------- 快捷键与剪贴板粘贴图片 ---------- */
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { closeModal(); $('#lb').classList.add('hidden'); }
+  if ((e.key === '/' || (e.ctrlKey && e.key.toLowerCase() === 'k')) && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+    e.preventDefault();
+    if (tab !== 'topics') { tab = 'topics'; render(true); }
+    setTimeout(() => $('#q')?.focus(), 40);
+  }
+});
+document.addEventListener('paste', e => {
+  if (!modalType) return;
+  const item = [...(e.clipboardData?.items || [])].find(i => i.type.startsWith('image/'));
+  if (!item) return;
+  const file = item.getAsFile();
+  if (modalType === 'record') recFile(file);
+  else if (modalType === 'day') dayFile(file);
+});
+
+load().then(() => { restoreTimerState(); render(true); }).catch(e => {
+  $('#view').innerHTML = `<div class="card"><h2>连不上本地服务</h2><div class="muted mt-8">${esc(e.message)}<br>请先双击桌面「2027 考研工作台」，再刷新本页。</div></div>`;
+});
+</script>
+</body>
+</html>

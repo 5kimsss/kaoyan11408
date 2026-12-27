@@ -1,0 +1,25 @@
+# Personal SQLite database & WAL journals (never commit personal data!)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Uploaded study photos & screenshots
+app/photos/*
+!app/photos/.gitkeep
+
+# Cloud sync credentials & deployment archives
+.cloud_sync.json
+*.zip
+
+# Python & OS / IDE artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.chrome-*/
+.edge-*/
